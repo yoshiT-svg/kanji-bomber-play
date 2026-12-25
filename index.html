@@ -1072,7 +1072,68 @@
       60% { transform: translateX(-6px); }
       80% { transform: translateX(6px); }
     }
-  </style>
+
+    /* ===== v4 ===== */
+    .main-btn + .main-btn { margin-top: 9px; }
+    .version-line { text-align: center; font-size: 0.72rem; color: var(--text-sub); margin-top: 14px; }
+    .btn-howto { background: linear-gradient(135deg, #1f9e9e, #14586b); }
+    .btn-save { background: linear-gradient(135deg, #3c6fd1, #274690); }
+    .btn-report { background: linear-gradient(135deg, #2f9e62, #1c6b45); }
+    .dual { display: block; position: relative; height: 6px; border-radius: 99px; background: rgba(0,0,0,0.45); overflow: hidden; margin: 5px 6px 0; }
+    .dual i, .dual b { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 99px; }
+    .dual i { background: var(--accent-cyan); opacity: 0.55; }
+    .dual b { background: var(--accent-yellow); }
+    .howto-icon { font-size: 3rem; line-height: 1.2; }
+    #howto-body h3 { margin: 4px 0 12px; font-size: 1.2rem; }
+    .howto-steps { text-align: left; margin: 0 0 16px; padding-left: 1.5em; font-size: 0.98rem; line-height: 1.7; }
+    .howto-steps li { margin-bottom: 8px; }
+    .howto-steps li::marker { color: var(--accent-yellow); font-weight: 900; }
+    .howto-list { display: grid; gap: 8px; }
+    .howto-list .main-btn { margin: 0; min-height: 46px; font-size: 0.92rem; }
+    .setting-row { width: 100%; min-height: 56px; display: flex; justify-content: space-between; align-items: center; gap: 10px; text-align: left; font-family: inherit; color: #fff; background: var(--bg-panel); border: 2px solid transparent; border-radius: 14px; padding: 8px 12px; margin-bottom: 8px; cursor: pointer; }
+    .setting-row.on { border-color: var(--accent-cyan); }
+    .setting-row b, .setting-easy b { display: block; font-size: 0.95rem; }
+    .setting-row small, .setting-easy small { color: var(--text-sub); font-size: 0.76rem; line-height: 1.4; display: block; }
+    .setting-row i { font-style: normal; font-weight: 900; font-size: 0.82rem; color: var(--text-sub); flex: none; }
+    .setting-row.on i { color: var(--accent-cyan); }
+    .setting-easy { padding: 8px 4px; }
+    .chosen { color: #ffb3c0; font-size: 0.86rem; }
+    .options-grid.smoke .opt-btn { filter: blur(11px); }
+    .options-grid.moving .opt-btn { pointer-events: none; opacity: 0.6; }
+    .reward-row { display: flex; flex-wrap: wrap; gap: 6px; font-size: 0.78rem; color: var(--text-sub); margin-bottom: 9px; }
+    .reward { flex: 1 1 40%; min-height: 40px; border-radius: 10px; border: 2px solid rgba(255,255,255,0.14); background: rgba(0,0,0,0.28); color: var(--text-sub); font-family: inherit; font-weight: bold; font-size: 0.78rem; cursor: pointer; }
+    .reward.ready { border-color: var(--accent-yellow); color: #fff; background: rgba(255,210,63,0.22); }
+    .reward.got { color: var(--accent-green); }
+    .rep-nav { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; font-size: 0.95rem; }
+    .rep-nav button { width: 44px; height: 44px; border: 0; border-radius: 12px; background: var(--bg-panel); color: #fff; font-size: 0.9rem; }
+    .rep-nav button:disabled { opacity: 0.25; }
+    .rep-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 7px; }
+    .rep-grid > div { background: rgba(0,0,0,0.28); border-radius: 12px; padding: 8px 10px; font-size: 0.76rem; color: var(--text-sub); line-height: 1.4; }
+    .rep-grid b { display: block; color: #fff; font-size: 1.25rem; }
+    .rep-grid small { font-size: 0.72rem; }
+    #report-content h4, .rep-h { margin: 18px 0 8px; font-size: 0.9rem; color: var(--accent-yellow); }
+    .rep-bars { display: grid; grid-template-columns: repeat(8, minmax(0,1fr)); gap: 5px; height: 130px; }
+    .rep-bars > div { display: flex; flex-direction: column; justify-content: flex-end; align-items: center; font-size: 0.66rem; color: var(--text-sub); }
+    .rep-bars em { font-style: normal; color: #fff; }
+    .rep-bars i { width: 100%; min-height: 2px; flex: none; border-radius: 5px 5px 0 0; background: #4a6fb5; }
+    .rep-bars .on i { background: var(--accent-yellow); }
+    .rep-bars span { margin-top: 3px; white-space: nowrap; }
+    .rep-grade { margin-bottom: 9px; font-size: 0.82rem; }
+    .rep-grade .dual { margin: 3px 0; height: 10px; }
+    .rep-grade small, .rep-note { color: var(--text-sub); font-size: 0.74rem; }
+    .rep-weak { margin: 0 0 12px; }
+    .save-confirm p { white-space: pre-line; font-size: 0.82rem; line-height: 1.7; margin: 0 0 10px; }
+    .save-confirm:not(:empty) { border: 1px solid var(--accent-yellow); border-radius: 12px; padding: 10px; margin-bottom: 10px; }
+    #pause-modal { z-index: 130; }
+    #howto-modal { z-index: 140; }
+    #welcome-modal { z-index: 125; }
+    #toast { width: max-content; }
+    .zukan-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .zukan-emoji { max-width: 100%; overflow: hidden; white-space: nowrap; }
+    .shop-item { gap: 10px; }
+    .shop-item > div { min-width: 0; }
+    .shop-btn { flex: none; }
+</style>
 </head>
 <body>
   <canvas id="fx-canvas"></canvas>
@@ -1101,7 +1162,7 @@
       <div class="toggle-group">
         <button id="btn-ruby-toggle" class="icon-toggle active" onclick="toggleRuby()">ふりがな</button>
         <button id="btn-sound-toggle" class="icon-toggle active" aria-label="効果音" onclick="toggleSound()">🔊</button>
-        <button id="btn-voice-toggle" class="icon-toggle active" aria-label="読み上げ" onclick="toggleVoice()">🗣️</button>
+        <button id="btn-settings" class="icon-toggle" aria-label="設定" onclick="openSettings()">⚙️</button>
       </div>
     </div>
 
@@ -1163,40 +1224,40 @@
 
       <!-- ③ 8つのミニゲーム＋2人対戦 -->
       <div class="game-grid">
-        <button class="game-launch-btn btn-juku" onclick="startJukuGame()">
+        <button class="game-launch-btn btn-juku" onclick="launch('juku')">
           <div><span class="launch-title">熟語ボンバー</span><span class="launch-desc">漢字を2つつないで熟語を作れ！</span></div>
           <span class="launch-icon">🈴</span>
         </button>
-        <button class="game-launch-btn btn-odd" onclick="startOddGame()">
+        <button class="game-launch-btn btn-odd" onclick="launch('odd')">
           <div><span class="launch-title">まちがいさがしボム</span><span class="launch-desc">1つだけちがう字を見つけろ！</span></div>
           <span class="launch-icon">👀</span>
         </button>
-        <button class="game-launch-btn btn-fuse" onclick="startFuseGame()">
+        <button class="game-launch-btn btn-fuse" onclick="launch('fuse')">
           <div><span class="launch-title">導火線ボンバー</span><span class="launch-desc">火が届く前に4択で解除！</span></div>
           <span class="launch-icon">🧨</span>
         </button>
-        <button class="game-launch-btn btn-swipe" onclick="startSwipeGame()">
+        <button class="game-launch-btn btn-swipe" onclick="launch('swipe')">
           <div><span class="launch-title">スワイプボンバー</span><span class="launch-desc">読みは正しい？左右に仕分け</span></div>
           <span class="launch-icon">⚡</span>
         </button>
-        <button class="game-launch-btn btn-meteor" onclick="startMeteorGame()">
+        <button class="game-launch-btn btn-meteor" onclick="launch('meteor')">
           <div><span class="launch-title">メテオボンバー</span><span class="launch-desc">降ってくる漢字を迎撃！</span></div>
           <span class="launch-icon">☄️</span>
         </button>
-        <button class="game-launch-btn btn-parts" onclick="startPartsGame()">
+        <button class="game-launch-btn btn-parts" onclick="launch('parts')">
           <div><span class="launch-title">合体パーツボンバー</span><span class="launch-desc">部品を集めて漢字を合体！</span></div>
           <span class="launch-icon">🧩</span>
         </button>
-        <button class="game-launch-btn btn-detective" onclick="startDetectiveGame()">
+        <button class="game-launch-btn btn-detective" onclick="launch('detective')">
           <div><span class="launch-title">イメチェン探偵ボム</span><span class="launch-desc">ヒントから漢字をさがせ！</span></div>
           <span class="launch-icon">🕵️</span>
         </button>
-        <button class="game-launch-btn btn-trace" onclick="startTraceGame()">
+        <button class="game-launch-btn btn-trace" onclick="launch('trace')">
           <div><span class="launch-title">なぞり書きボンバー</span><span class="launch-desc">正しい書き順で大爆発！</span></div>
           <span class="launch-icon">✏️</span>
         </button>
       </div>
-      <button class="game-launch-btn btn-duel" onclick="openDuel()">
+      <button class="game-launch-btn btn-duel" onclick="launch('duel')">
         <div>
           <span class="launch-title">2人で対戦</span>
           <span class="launch-desc">向かい合って爆弾の押し合い！親子で学年を変えてもOK</span>
@@ -1226,7 +1287,12 @@
           <span style="font-size:1.35rem;">📊</span>
           <span>レポート</span>
         </button>
+        <button class="sub-menu-btn btn-howto" onclick="openHowtoList()">
+          <span style="font-size:1.35rem;">❓</span>
+          <span>遊び方</span>
+        </button>
       </div>
+      <div class="version-line no-easy">漢字ボンバー v4</div>
     </div>
 
     <!-- ==================== 2. 導火線ボンバー ==================== -->
@@ -1235,7 +1301,7 @@
         <div class="hud-item"><span class="hud-label">もんだい</span><span class="hud-val" id="fuse-q-num">1/10</span></div>
         <div class="hud-item"><span class="hud-label">コンボ</span><span class="hud-val" id="fuse-combo">0</span></div>
         <div class="hud-item"><span class="hud-label">スコア</span><span class="hud-val" id="fuse-score">0</span></div>
-        <button class="quit-btn" onclick="abortGame()">やめる</button>
+        <button class="quit-btn" onclick="abortGame()">⏸ やめる</button>
       </div>
       <div class="fuse-track"><div class="fuse-fill" id="fuse-bar"></div></div>
       <div class="bomb-stage">
@@ -1257,7 +1323,7 @@
         <div class="hud-item"><span class="hud-label">のこり時間</span><span class="hud-val" id="swipe-time" style="color:var(--accent-red);">30.0</span></div>
         <div class="hud-item"><span class="hud-label">連続ターボ</span><span class="hud-val" id="swipe-combo">0</span></div>
         <div class="hud-item"><span class="hud-label">スコア</span><span class="hud-val" id="swipe-score">0</span></div>
-        <button class="quit-btn" onclick="abortGame()">やめる</button>
+        <button class="quit-btn" onclick="abortGame()">⏸ やめる</button>
       </div>
       <div class="swipe-arena">
         <div class="swipe-guides">
@@ -1288,7 +1354,7 @@
         <div class="hud-item"><span class="hud-label">ライフ</span><span class="hud-val" id="meteor-life" style="color:var(--accent-red);">❤️❤️❤️</span></div>
         <div class="hud-item"><span class="hud-label">のこり</span><span class="hud-val" id="meteor-time">35</span></div>
         <div class="hud-item"><span class="hud-label">スコア</span><span class="hud-val" id="meteor-score">0</span></div>
-        <button class="quit-btn" onclick="abortGame()">やめる</button>
+        <button class="quit-btn" onclick="abortGame()">⏸ やめる</button>
       </div>
       <div class="meteor-field" id="meteor-field">
         <div class="meteor-danger-line"></div>
@@ -1309,7 +1375,7 @@
         <div class="hud-item"><span class="hud-label">もんだい</span><span class="hud-val" id="parts-q-num">1/8</span></div>
         <div class="hud-item"><span class="hud-label">コンボ</span><span class="hud-val" id="parts-combo">0</span></div>
         <div class="hud-item"><span class="hud-label">スコア</span><span class="hud-val" id="parts-score">0</span></div>
-        <button class="quit-btn" onclick="abortGame()">やめる</button>
+        <button class="quit-btn" onclick="abortGame()">⏸ やめる</button>
       </div>
       <div class="bomb-stage">
         <span class="grade-pill-mini" id="parts-grade-pill">小学1年</span>
@@ -1328,7 +1394,7 @@
         <div class="hud-item"><span class="hud-label">もんだい</span><span class="hud-val" id="det-q-num">1/8</span></div>
         <div class="hud-item"><span class="hud-label">コンボ</span><span class="hud-val" id="det-combo">0</span></div>
         <div class="hud-item"><span class="hud-label">スコア</span><span class="hud-val" id="det-score">0</span></div>
-        <button class="quit-btn" onclick="abortGame()">やめる</button>
+        <button class="quit-btn" onclick="abortGame()">⏸ やめる</button>
       </div>
       <div class="bomb-stage">
         <span class="grade-pill-mini" id="det-grade-pill">小学1年</span>
@@ -1345,7 +1411,7 @@
         <div class="hud-item"><span class="hud-label" id="course-title">今日のボム</span><span class="hud-val" id="course-num">1/10</span></div>
         <div class="hud-item"><span class="hud-label">コンボ</span><span class="hud-val" id="course-combo">0</span></div>
         <div class="hud-item"><span class="hud-label">スコア</span><span class="hud-val" id="course-score">0</span></div>
-        <button class="quit-btn" onclick="abortGame()">やめる</button>
+        <button class="quit-btn" onclick="abortGame()">⏸ やめる</button>
       </div>
       <div class="course-bar"><i id="course-progress"></i></div>
       <div class="bomb-stage" id="course-stage"></div>
@@ -1368,7 +1434,7 @@
         <div class="hud-item"><span class="hud-label">ライフ</span><span class="hud-val" id="boss-life"></span></div>
         <div class="hud-item"><span class="hud-label">コンボ</span><span class="hud-val" id="boss-combo">0</span></div>
         <div class="hud-item"><span class="hud-label">スコア</span><span class="hud-val" id="boss-score">0</span></div>
-        <button class="quit-btn" onclick="openMap()">にげる</button>
+        <button class="quit-btn" onclick="abortGame()">⏸ やめる</button>
       </div>
       <div class="boss-box">
         <div style="font-weight:900;" id="boss-name"></div>
@@ -1387,7 +1453,7 @@
         <div class="hud-item"><span class="hud-label">のこり</span><span class="hud-val" id="juku-time" style="color:var(--accent-red);">60</span></div>
         <div class="hud-item"><span class="hud-label">コンボ</span><span class="hud-val" id="juku-combo">0</span></div>
         <div class="hud-item"><span class="hud-label">スコア</span><span class="hud-val" id="juku-score">0</span></div>
-        <button class="quit-btn" onclick="abortGame()">やめる</button>
+        <button class="quit-btn" onclick="abortGame()">⏸ やめる</button>
       </div>
       <div class="target-box"><small>🎯 ねらいの熟語（つくると2倍！）</small><b id="juku-target"></b><small>ほかの熟語をつくってもOK。読む順に2文字タップ！</small></div>
       <div class="juku-grid" id="juku-grid"></div>
@@ -1401,7 +1467,7 @@
         <div class="hud-item"><span class="hud-label">のこり</span><span class="hud-val" id="odd-time" style="color:var(--accent-red);">45</span></div>
         <div class="hud-item"><span class="hud-label">レベル</span><span class="hud-val" id="odd-level">1</span></div>
         <div class="hud-item"><span class="hud-label">スコア</span><span class="hud-val" id="odd-score">0</span></div>
-        <button class="quit-btn" onclick="abortGame()">やめる</button>
+        <button class="quit-btn" onclick="abortGame()">⏸ やめる</button>
       </div>
       <div class="target-box"><small>👀 1つだけちがう漢字をさがせ！</small><b id="odd-msg" style="font-size:1.15rem;"></b></div>
       <div class="odd-grid" id="odd-grid"></div>
@@ -1414,6 +1480,8 @@
         <p style="margin:0 0 12px; font-size:0.88rem; line-height:1.65;">スマホをまん中に置いて、向かい合って対戦！正解すると爆弾を相手へ押し出せる。まちがえると少しのあいだ動けない。学年を変えれば親子でもいい勝負に！</p>
         <div class="panel-label"><span>🔵 手前の人の学年</span></div><div class="duel-set" id="duel-g1"></div>
         <div class="panel-label"><span>🔴 向かいの人の学年</span></div><div class="duel-set" id="duel-g2"></div>
+        <div class="panel-label"><span>🏁 勝ちまでの差</span></div><div class="duel-set" id="duel-goal"></div>
+        <div class="panel-label"><span>❓ 出る問題</span></div><div class="duel-set" id="duel-type"></div>
         <button class="main-btn" onclick="startDuel()">対戦スタート！</button>
         <p style="margin:10px 0 0; font-size:0.76rem; color:var(--text-sub);">対戦の結果は、図鑑や苦手の記録には入りません。</p>
       </div>
@@ -1466,6 +1534,7 @@
         </div>
         <div class="zukan-progress-bar"><div class="zukan-progress-fill" id="zukan-rate-bar" style="width:0%;"></div></div>
         <div class="filter-row" id="zukan-grade-filters"></div>
+        <div class="reward-row" id="zukan-rewards"></div>
         <div class="filter-row" id="zukan-status-filters">
           <button class="filter-pill status-pill active" data-status="all" onclick="setZukanStatus('all')">すべて</button>
           <button class="filter-pill status-pill" data-status="unlocked" onclick="setZukanStatus('unlocked')">✅ 発見済み</button>
@@ -1535,8 +1604,10 @@
       <div class="panel-label"><span>復元（コードを貼る）</span></div>
       <textarea id="save-code-in" rows="4" placeholder="ここにセーブコードを貼り付け" style="width:100%; box-sizing:border-box; margin-bottom:8px; font-size:0.7rem; background:#0b1424; color:#fff; border:1px solid #3d4663; border-radius:8px; padding:8px;"></textarea>
       <button class="game-launch-btn btn-fuse" style="justify-content:center; min-height:46px; margin-bottom:8px;" onclick="restoreSaveCode()">
-        <span class="launch-title" style="font-size:0.92rem;">♻️ このコードで復元する（今の記録は置き換わります）</span>
+        <span class="launch-title" style="font-size:0.92rem;">♻️ このコードを確認する</span>
       </button>
+      <div id="save-confirm" class="save-confirm"></div>
+      <button id="save-undo" class="load-more-btn" style="display:none; margin:0 0 10px;" onclick="undoRestore()">↩️ 1つ前の記録にもどす</button>
       <div id="save-status" style="font-size:0.78rem; color:var(--accent-cyan); line-height:1.5;"></div>
     </div>
   </div>
@@ -1545,12 +1616,51 @@
   <div id="report-modal" class="modal-backdrop" onclick="closeReportModal()">
     <div class="modal-card" onclick="event.stopPropagation()">
       <button class="modal-close" onclick="closeReportModal()">✕</button>
-      <h3 style="margin:0 0 8px; color:var(--accent-yellow);">📊 学習レポート（今週）</h3>
+      <h3 style="margin:0 0 8px; color:var(--accent-yellow);">📊 学習レポート</h3>
       <div id="report-content" style="font-size:0.86rem; line-height:1.7; color:#fff;"></div>
-      <canvas id="report-canvas" width="760" height="1020" style="width:100%; max-width:380px; display:block; margin:12px auto; border-radius:12px;"></canvas>
+      <h4 class="rep-h">画像で残す</h4>
+      <canvas id="report-canvas" width="760" height="1200" style="width:100%; max-width:380px; display:block; margin:12px auto; border-radius:12px;"></canvas>
       <button class="game-launch-btn btn-parts" style="justify-content:center; min-height:46px;" onclick="downloadReportImage()">
         <span class="launch-title" style="font-size:0.92rem;">🖼️ レポートを画像で保存</span>
       </button>
+    </div>
+  </div>
+
+  <!-- 一時停止 -->
+  <div id="pause-modal" class="modal-backdrop">
+    <div class="modal-card" style="text-align:center;">
+      <div class="howto-icon">⏸️</div>
+      <h3 style="margin:0 0 14px;">一時停止</h3>
+      <button class="main-btn" onclick="resumeClock()">▶ つづける</button>
+      <button class="main-btn sub" onclick="howtoFromPause()">❓ 遊び方を見る</button>
+      <button class="main-btn sub" onclick="quitFromPause()">🏠 ゲームをやめる</button>
+    </div>
+  </div>
+
+  <!-- 遊び方 -->
+  <div id="howto-modal" class="modal-backdrop" onclick="closeHowto()">
+    <div class="modal-card" onclick="event.stopPropagation()">
+      <button class="modal-close" aria-label="とじる" onclick="closeHowto()">✕</button>
+      <div id="howto-body" style="text-align:center;"></div>
+    </div>
+  </div>
+
+  <!-- 設定 -->
+  <div id="settings-modal" class="modal-backdrop" onclick="closeSettings()">
+    <div class="modal-card" onclick="event.stopPropagation()">
+      <button class="modal-close" aria-label="とじる" onclick="closeSettings()">✕</button>
+      <h3 style="margin:0 0 12px; color:var(--accent-yellow);">⚙️ せってい</h3>
+      <div id="settings-list"></div>
+    </div>
+  </div>
+
+  <!-- はじめての案内 -->
+  <div id="welcome-modal" class="modal-backdrop">
+    <div class="modal-card no-easy" style="text-align:center;">
+      <div class="howto-icon">💣</div>
+      <h3 style="margin:0 0 6px;">漢字ボンバーへようこそ！</h3>
+      <p style="font-size:0.92rem; line-height:1.7; margin:0 0 14px;">なんねんせいの かんじから はじめる？</p>
+      <div class="grade-grid" id="welcome-grades"></div>
     </div>
   </div>
 
@@ -5962,13 +6072,21 @@
       { id: "classic", name: "クラシックボム", icon: "💣", color: "#ff6b2b", price: 0, desc: "王道の黒爆弾！ど派手なオレンジ爆発！" },
       { id: "suika",   name: "スイカボム",     icon: "🍉", color: "#2ecc71", price: 150, desc: "夏気分全開！爽やかグリーン＆レッド爆発！" },
       { id: "hanabi",  name: "打ち上げ花火玉", icon: "🎆", color: "#00d2ff", price: 300, desc: "夜空を彩るキラキラシアン＆ゴールド花火！" },
-      { id: "neko",    name: "ネコボム",       icon: "🐱", color: "#ff9ff3", price: 500, desc: "にゃんと可愛い！ピンクの肉球パーティクル！" },
-      { id: "gold",    name: "ゴールドボム",   icon: "👑", color: "#ffd700", price: 1000, desc: "漢字マスターの証！まばゆい黄金の輝き！" }
+      { id: "neko",    name: "ネコボム",       icon: "🐱", color: "#ff9ff3", price: 500, desc: "にゃんと可愛い！ピンクの肉球パーティクル！", fx: "🐾" },
+      { id: "gold",    name: "ゴールドボム",   icon: "👑", color: "#ffd700", price: 1000, desc: "漢字マスターの証！まばゆい黄金の輝き！" },
+      { id: "sakura",  name: "サクラボム",     icon: "🌸", color: "#ffb7d5", price: 1500, fx: "🌸", desc: "爆発すると花びらがひらひら舞う！" },
+      { id: "rocket",  name: "ロケットボム",   icon: "🚀", color: "#7bd3ff", price: 2500, fx: "⭐", desc: "星をまきちらして飛んでいく！" },
+      { id: "dragon",  name: "ドラゴンボム",   icon: "🐲", color: "#3ddc84", price: 4000, fx: "🔥", desc: "炎をふきあげる伝説の爆弾！" },
+      { id: "rainbow", name: "にじいろボム",   icon: "🌈", color: "#c86bff", price: 6000, fx: "✨", desc: "コインをためきった人だけの、きらめく七色！" }
     ];
+
+    // ゲーム用の時計。一時停止中は進まない（extras.js の openPause / resumeClock が操作する）
+    let pauseAt = null, pauseShift = 0;
+    const gameNow = () => (pauseAt ?? performance.now()) - pauseShift;
 
     const SAVE_KEY = "kanji_bomber_standalone_v1";
     const defaultSave = {
-      settings: { rubyEnabled: true, soundEnabled: true, voiceEnabled: true, traceGuide: true, newPerDay: 5, pool: "g1", difficulty: "normal" },
+      settings: { rubyEnabled: true, soundEnabled: true, voiceEnabled: true, traceGuide: true, newPerDay: 5, bgmEnabled: false, vibration: true, calmMotion: false, easyText: "auto", pool: "g1", difficulty: "normal" },
       coins: 100,
       ownedSkins: ["classic"],
       equippedSkin: "classic",
@@ -5978,15 +6096,18 @@
       stages: {},
       bosses: {},
       missions: { date: "", list: [], prog: {}, bonus: false },
-      log: {}
+      log: {},
+      howto: {},
+      rewards: {}
     };
 
+    let isFirstRun = false;
     let saveData = loadSave();
 
     function loadSave() {
       try {
         const raw = localStorage.getItem(SAVE_KEY);
-        if (!raw) return JSON.parse(JSON.stringify(defaultSave));
+        if (!raw) { isFirstRun = true; return JSON.parse(JSON.stringify(defaultSave)); }
         const p = JSON.parse(raw);
         return {
           ...defaultSave,
@@ -5998,7 +6119,10 @@
           daily: { ...defaultSave.daily, ...(p.daily || {}), history: Array.isArray(p.daily?.history) ? p.daily.history : [] },
           stages: p.stages || {},
           bosses: p.bosses || {},
-          log: p.log || {}
+          missions: { ...defaultSave.missions, ...(p.missions || {}) },
+          log: p.log || {},
+          howto: p.howto || {},
+          rewards: p.rewards || {}
         };
       } catch (e) {
         return JSON.parse(JSON.stringify(defaultSave));
@@ -6006,7 +6130,7 @@
     }
 
     function persistSave() {
-      try { localStorage.setItem(SAVE_KEY, JSON.stringify(saveData)); } catch (e) {}
+      flushSave();
       updateTopBar();
     }
 
@@ -6060,16 +6184,19 @@
       return { key: "bronze", label: "🥉 ブロンズ", icon: "💣" };
     }
 
-    function recordAnswer(k, isCorrect, elapsedMs, limitMs, lightEvidence = false, skipStreak = false) {
+    function recordAnswer(k, isCorrect, elapsedMs, limitMs, lightEvidence = false, skipStreak = false, skipLog = false) {
       if (!skipStreak) bumpStreak(isCorrect);
       const stat = getKanjiStat(k.id);
-      const isNewKanji = (stat.correct + stat.miss) === 0;
-      const logDay = saveData.log[dayStr()] || (saveData.log[dayStr()] = { a: 0, c: 0, f: 0 });
-      logDay.a += 1;
-      if (isCorrect) logDay.c += 1;
-      if (isNewKanji) logDay.f += 1;
+      const logDay = saveData.log[dayStr()] || (saveData.log[dayStr()] = { a: 0, c: 0, f: 0, t: 0 });
+      if (!skipLog) {
+        logDay.a += 1;
+        if (isCorrect) logDay.c += 1;
+        logDay.t = (logDay.t || 0) + Math.min(60000, Math.max(0, Math.round(elapsedMs))); // 学習時間（1問は最大1分まで）
+      }
+      if (isCorrect && stat.correct === 0) logDay.f += 1; // はじめて正解した漢字だけを数える
       const logKeys = Object.keys(saveData.log);
       if (logKeys.length > 120) logKeys.sort().slice(0, logKeys.length - 120).forEach(d => delete saveData.log[d]);
+      scheduleSave();
       updateSchedule(stat, isCorrect, lightEvidence);
       if (isCorrect) {
         stat.correct += 1;
@@ -6103,47 +6230,11 @@
     }
 
     /* =====================================================================
-       5. Web Audio API 効果音 ＆ Canvasパーティクル爆発・花火
+       5. Canvasパーティクル爆発・花火（音は audio.js）
        ===================================================================== */
-    let audioCtx = null;
-    function playTone(type) {
-      if (!saveData.settings.soundEnabled) return;
-      try {
-        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-        if (audioCtx.state === "suspended") audioCtx.resume();
-        const now = audioCtx.currentTime;
-
-        const beep = (wave, f1, f2, dur, vol = 0.2, delay = 0) => {
-          const osc = audioCtx.createOscillator();
-          const gain = audioCtx.createGain();
-          osc.type = wave;
-          osc.connect(gain);
-          gain.connect(audioCtx.destination);
-          osc.frequency.setValueAtTime(f1, now + delay);
-          osc.frequency.exponentialRampToValueAtTime(Math.max(20, f2), now + delay + dur);
-          gain.gain.setValueAtTime(vol, now + delay);
-          gain.gain.exponentialRampToValueAtTime(0.01, now + delay + dur);
-          osc.start(now + delay);
-          osc.stop(now + delay + dur + 0.02);
-        };
-
-        if (type === "boom") beep("sawtooth", 170, 35, 0.28, 0.26);
-        else if (type === "swipe") beep("triangle", 420, 780, 0.12, 0.18);
-        else if (type === "hit") beep("sine", 620, 1100, 0.14, 0.22);
-        else if (type === "combine") {
-          beep("triangle", 440, 660, 0.1, 0.2, 0);
-          beep("triangle", 660, 1046, 0.18, 0.22, 0.08);
-        }
-        else if (type === "miss") beep("square", 150, 90, 0.24, 0.18);
-        else if (type === "win") {
-          [523, 659, 784, 1046].forEach((f, i) => beep("triangle", f, f * 1.02, 0.22, 0.16, i * 0.085));
-        }
-      } catch (e) {}
-    }
-
     const fxCanvas = document.getElementById("fx-canvas");
     const fxCtx = fxCanvas.getContext("2d");
-    let particles = [];
+    let particles = [], fxRunning = false;
 
     function resizeFx() {
       fxCanvas.width = window.innerWidth;
@@ -6153,7 +6244,10 @@
     resizeFx();
 
     function spawnExplosion(x, y, overrideColor = null, count = 28) {
-      const skinColor = overrideColor || getCurrentSkin().color;
+      if (saveData.settings.calmMotion) count = Math.ceil(count / 4);
+      const skin = getCurrentSkin(), skinColor = overrideColor || skin.color;
+      if (particles.length > 260) particles.splice(0, particles.length - 260);
+      if (!fxRunning) { fxRunning = true; requestAnimationFrame(fxLoop); }
       const colors = [skinColor, "#ffd23f", "#ff6b2b", "#00d2ff", "#ffffff"];
       for (let i = 0; i < count; i++) {
         const angle = (Math.PI * 2 * i) / count + Math.random() * 0.35;
@@ -6164,7 +6258,8 @@
           vy: Math.sin(angle) * speed,
           life: 1,
           size: 4 + Math.random() * 5,
-          color: colors[i % colors.length]
+          color: colors[i % colors.length],
+          fx: skin.fx && i % 4 === 0 ? skin.fx : null
         });
       }
     }
@@ -6178,16 +6273,24 @@
         p.vy += 0.18;
         p.life *= 0.92;
         fxCtx.globalAlpha = p.life;
+        if (p.fx) {
+          fxCtx.font = `${p.size * 4}px sans-serif`;
+          fxCtx.fillText(p.fx, p.x, p.y);
+          return;
+        }
         fxCtx.fillStyle = p.color;
         fxCtx.beginPath();
         fxCtx.arc(p.x, p.y, p.size * p.life, 0, Math.PI * 2);
         fxCtx.fill();
       });
       fxCtx.globalAlpha = 1;
-      requestAnimationFrame(fxLoop);
+      // 粒がなくなったら描画を止める（電池の節約）
+      fxRunning = particles.length > 0;
+      if (fxRunning) requestAnimationFrame(fxLoop);
     }
 
     function triggerShake() {
+      if (saveData.settings.calmMotion) return;
       const app = document.getElementById("app");
       app.classList.remove("shake");
       void app.offsetWidth;
@@ -6224,6 +6327,7 @@
     }
 
     function stopAllLoops() {
+      resumeClock();
       clearInterval(activeTimer);
       cancelAnimationFrame(meteorRaf);
       if (session) session.ended = true;
@@ -6242,7 +6346,7 @@
     }
 
     function abortGame() {
-      goHome();
+      openPause();
     }
 
     function updateTopBar() {
@@ -6259,7 +6363,6 @@
       const soundBtn = document.getElementById("btn-sound-toggle");
       soundBtn.classList.toggle("active", saveData.settings.soundEnabled);
       soundBtn.textContent = saveData.settings.soundEnabled ? "🔊" : "🔇";
-      document.getElementById("btn-voice-toggle").classList.toggle("active", saveData.settings.voiceEnabled);
     }
 
     function toggleRuby() {
@@ -6287,7 +6390,8 @@
         const chip = document.createElement("div");
         chip.className = "select-chip" + (saveData.settings.pool === item.key ? " selected" : "");
         chip.dataset.pool = item.key;
-        chip.innerHTML = `${item.label}<span class="chip-sub">${item.count}字</span>`;
+        const gp = gradeProgress(item.key);
+        chip.innerHTML = `${item.label}<span class="chip-sub">${gp.found ? `${gp.found}／` : ""}${item.count}字</span><span class="dual"><i style="width:${gp.foundPct}%"></i><b style="width:${gp.donePct}%"></b></span>`;
         chip.onclick = () => selectPool(item.key);
         gradeBox.appendChild(chip);
       });
@@ -6335,6 +6439,7 @@
       updateSelectedPoolInfo();
       persistSave();
       renderDailyPanel();
+      applyEasyText();
     }
 
     function selectDiff(diff) {
@@ -6431,11 +6536,11 @@
         });
       }
 
-      session.qStartTime = performance.now();
+      session.qStartTime = gameNow();
       const bar = document.getElementById("fuse-bar");
       bar.style.width = "100%";
       activeTimer = setInterval(() => {
-        const ratio = Math.max(0, 1 - (performance.now() - session.qStartTime) / session.limitMs);
+        const ratio = Math.max(0, 1 - (gameNow() - session.qStartTime) / session.limitMs);
         bar.style.width = `${ratio * 100}%`;
         if (ratio <= 0) {
           clearInterval(activeTimer);
@@ -6447,6 +6552,9 @@
     function buildKanjiChoices(q, count) {
       const same = window.KANJI_DB.getByKey(q.gradeKey), all = same.length >= 18 ? same : window.KANJI_DB.getAll();
       const set = new Set([q.kanji]);
+      // 前にまちがえて選んだ字があれば、もう一度見くらべられるように必ず混ぜる
+      const mix = saveData.progress[q.id]?.mix;
+      if (mix && mix !== q.kanji) set.add(mix);
       (q.decoys || []).forEach(d => { if (d && set.size < count) set.add(d); });
       let guard = 0;
       while (set.size < count && guard++ < 80) {
@@ -6480,7 +6588,7 @@
       session.locked = true;
       clearInterval(activeTimer);
 
-      const elapsed = Math.min(session.limitMs, performance.now() - session.qStartTime);
+      const elapsed = Math.min(session.limitMs, gameNow() - session.qStartTime);
       session.totalMs += elapsed;
       recordAnswer(q, isCorrect, elapsed, session.limitMs);
 
@@ -6526,7 +6634,9 @@
       nextSwipeCard();
 
       activeTimer = setInterval(() => {
+        if (pauseAt !== null) return;
         session.timeLeft = Math.max(0, session.timeLeft - 0.1);
+        lastSeconds(session.timeLeft);
         document.getElementById("swipe-time").textContent = session.timeLeft.toFixed(1);
         if (session.timeLeft <= 0) { clearInterval(activeTimer); finishSession(); }
       }, 100);
@@ -6553,13 +6663,13 @@
       document.getElementById("swipe-emoji").textContent = q.emoji;
       document.getElementById("swipe-kanji").textContent = q.kanji;
       document.getElementById("swipe-reading").textContent = shownRead;
-      session.qStartTime = performance.now();
+      session.qStartTime = gameNow();
     }
 
     function handleSwipeAnswer(userSaysTrue) {
-      if (!currentSwipeItem || currentSwipeItem.answered || session.ended || performance.now() < session.penaltyUntil) return;
+      if (!currentSwipeItem || currentSwipeItem.answered || session.ended || gameNow() < session.penaltyUntil) return;
       currentSwipeItem.answered = true;
-      const elapsed = performance.now() - session.qStartTime;
+      const elapsed = gameNow() - session.qStartTime;
       session.totalMs += elapsed;
       session.totalAnswered += 1;
 
@@ -6582,7 +6692,7 @@
         playTone("miss");
         triggerShake();
         session.combo = 0;
-        session.penaltyUntil = performance.now() + 650;
+        session.penaltyUntil = gameNow() + 650;
         if (!session.mistakes.some(m => m.id === q.id)) session.mistakes.push(q);
         later(nextSwipeCard, 420);
       }
@@ -6641,15 +6751,17 @@
         speed: cfg.meteorSpeed,
         target: null,
         bombs: [],
-        lastTs: performance.now(),
-        waveStart: performance.now()
+        lastTs: gameNow(),
+        waveStart: gameNow()
       };
       showScreen("screen-meteor");
       updateMeteorHud();
       spawnMeteorWave();
 
       activeTimer = setInterval(() => {
+        if (pauseAt !== null) return;
         meteorState.timeLeft = Math.max(0, meteorState.timeLeft - 1);
+        lastSeconds(meteorState.timeLeft);
         document.getElementById("meteor-time").textContent = meteorState.timeLeft;
         if (meteorState.timeLeft <= 0) {
           stopAllLoops();
@@ -6674,7 +6786,7 @@
       const pool = getActivePool();
       const target = pool[Math.floor(Math.random() * pool.length)];
       meteorState.target = target;
-      meteorState.waveStart = performance.now();
+      meteorState.waveStart = gameNow();
 
       document.getElementById("meteor-emoji").textContent = target.emoji;
       document.getElementById("meteor-reading").textContent = `よみ：${getPrimaryReading(target)}`;
@@ -6699,7 +6811,7 @@
     }
 
     function onMeteorTap(bomb) {
-      const elapsed = performance.now() - meteorState.waveStart;
+      const elapsed = gameNow() - meteorState.waveStart;
       session.totalMs += elapsed;
       session.totalAnswered += 1;
       const rect = bomb.el.getBoundingClientRect();
@@ -6742,7 +6854,8 @@
       }
     }
 
-    function meteorLoop(ts) {
+    function meteorLoop() {
+      const ts = gameNow();
       const dt = Math.min(50, ts - meteorState.lastTs);
       meteorState.lastTs = ts;
       let hitGround = false;
@@ -6830,7 +6943,7 @@
         btn.onclick = () => onPartTap(p, btn);
         poolEl.appendChild(btn);
       });
-      session.qStartTime = performance.now();
+      session.qStartTime = gameNow();
     }
 
     function renderPartsSlots() {
@@ -6867,7 +6980,7 @@
 
       if (partsState.selected.length === partsState.q.parts.length) {
         partsState.locked = true;
-        const elapsed = performance.now() - session.qStartTime;
+        const elapsed = gameNow() - session.qStartTime;
         session.totalMs += elapsed;
 
         const isCorrect = partsState.selected.join("+") === partsState.q.parts.join("+");
@@ -6937,13 +7050,13 @@
         btn.onclick = () => submitDetectiveAnswer(ch === q.kanji, btn, q);
         grid.appendChild(btn);
       });
-      session.qStartTime = performance.now();
+      session.qStartTime = gameNow();
     }
 
     function submitDetectiveAnswer(isCorrect, btnEl, q) {
       if (session.locked) return;
       session.locked = true;
-      const elapsed = performance.now() - session.qStartTime;
+      const elapsed = gameNow() - session.qStartTime;
       session.totalMs += elapsed;
       recordAnswer(q, isCorrect, elapsed, 8000);
 
@@ -7025,13 +7138,6 @@
     }
     const speakReading = k => speak(getPrimaryReading(k));
     const plainSentence = k => k.sentence.replace(/\([ぁ-んァ-ヶー]+\)/g, "").replace("【　】", k.kanji);
-
-    function toggleVoice() {
-      saveData.settings.voiceEnabled = !saveData.settings.voiceEnabled;
-      if (!saveData.settings.voiceEnabled && window.speechSynthesis) speechSynthesis.cancel();
-      persistSave();
-      speak("よみあげ、オン");
-    }
 
     // 画面を離れたあとに古いタイマーが次の問題を始めないようにする
     function later(fn, ms) {
@@ -7278,8 +7384,7 @@
       const fresh = unseenForDaily().slice(0, freshCount(reviews.length));
       const items = [];
       shuffle(reviews).forEach((k, i) => {
-        const type = i % 3 === 2 && canAsk(k, "trace") ? "trace" : quizType(i);
-        items.push({ type, k });
+        items.push({ type: bestType(k, i), k });
       });
       fresh.forEach(k => items.push({ type: "intro", k }));
       shuffle(fresh).forEach((k, i) => items.push({ type: quizType(i), k }));
@@ -7289,7 +7394,7 @@
         const used = new Set(items.map(q => q.k.id));
         const rest = window.KANJI_DB.getAll().filter(k => isSeen(k) && !used.has(k.id));
         const weakFirst = shuffle(rest).sort((a, b) => saveData.progress[b.id].weakness - saveData.progress[a.id].weakness);
-        weakFirst.slice(0, dailyGoal() - asked()).forEach((k, i) => items.push({ type: quizType(i), k }));
+        weakFirst.slice(0, dailyGoal() - asked()).forEach((k, i) => items.push({ type: bestType(k, i), k }));
       }
       startCourse({ mode: "daily", title: "今日のボム", items, requeue: true });
     }
@@ -7353,7 +7458,7 @@
         return;
       }
 
-      session.qStartTime = performance.now();
+      session.qStartTime = gameNow();
       if (type === "trace") {
         stage.innerHTML = `${pill}
           <div class="q-label" style="margin-top:22px;">✏️ 【　】に入る漢字を書こう！</div>
@@ -7372,7 +7477,7 @@
         return;
       }
 
-      renderQuiz(stage, ans, type, k, pill, ok => answerCourse(ok, 100));
+      renderQuiz(stage, ans, type, k, pill, (ok, chosen) => answerCourse(ok, 100, null, chosen));
     }
 
     // 4択（漢字えらび／読みえらび）を描く。コースとボス戦で共用
@@ -7395,20 +7500,31 @@
           answered = true;
           b.classList.add(c === correct ? "correct" : "wrong");
           grid.querySelectorAll(".opt-btn").forEach(x => { if (x.textContent === correct) x.classList.add("correct"); });
-          onAnswer(c === correct, b);
+          recordSkill(k, type, c === correct);
+          if (fill) getKanjiStat(k.id).mix = c === correct ? undefined : c;
+          onAnswer(c === correct, c);
         });
         if (!fill) b.style.fontSize = "1.15rem";
       });
       return () => { answered = true; };
     }
 
-    function answerCourse(ok, base, note = null) {
+    // まちがえて選んだ字・読みの説明
+    function chosenNote(k, type, chosen) {
+      if (!chosen || type === "trace") return "";
+      if (type === "read") return `<br /><span class="chosen">えらんだ読み：${chosen}</span>`;
+      const o = window.KANJI_DB.getAll().find(x => x.kanji === chosen);
+      return o ? `<br /><span class="chosen">えらんだ字：${o.emoji}【${o.kanji}】は「${getPrimaryReading(o)}」。形を見くらべよう！</span>` : "";
+    }
+
+    function answerCourse(ok, base, note = null, chosen = null) {
       if (session.locked) return;
       session.locked = true;
       const { type, k, retry } = session.items[session.index];
-      const ms = performance.now() - session.qStartTime;
+      const ms = gameNow() - session.qStartTime;
       if (!retry) {
         recordAnswer(k, ok, ms, type === "trace" ? 40000 : 10000);
+        if (type === "trace") recordSkill(k, type, ok);
         session.totalAnswered++;
         session.totalMs += ms;
         if (ok) session.correctCount++;
@@ -7430,7 +7546,7 @@
         triggerShake();
         if (!session.mistakes.some(m => m.id === k.id)) session.mistakes.push(k);
         // 今日のボムは、正解できるまで最後にもう一度出す
-        if (session.requeue) session.items.push({ type: type === "trace" ? "fill" : type, k, retry: true });
+        if (session.requeue) session.items.push({ type: otherType(type), k, retry: true });
         speakReading(k);
       }
       persistSave();
@@ -7442,7 +7558,7 @@
         if (type !== "trace") ans.innerHTML = "";
         const div = document.createElement("div");
         div.className = "explain";
-        div.innerHTML = `<strong>こたえは【${k.kanji}】 ${getPrimaryReading(k)}</strong><br />${renderRuby(k.funny)}`;
+        div.innerHTML = `<strong>こたえは【${k.kanji}】 ${getPrimaryReading(k)}</strong><br />${renderRuby(k.funny)}${chosenNote(k, type, chosen)}`;
         ans.appendChild(div);
         addButton(ans, "つぎへ ▶", "main-btn", nextCourseItem).scrollIntoView({ block: "nearest" });
       }
@@ -7463,8 +7579,8 @@
         <div class="daily-head"><span class="big">${doneToday ? "🎉" : "🧨"}</span>
           <div><strong>今日のボム${streak ? `　🔥 ${streak}日連続` : ""}</strong><small>${desc}</small></div></div>
         <div class="week-row">${week}</div>`;
-      addButton(box, doneToday ? `もう${total}問やる` : `今日の${total}問スタート！`, "main-btn" + (doneToday ? " sub" : ""), startDaily);
-      if (due > 0) addButton(box, `🧨 復習だけ全部やる（${due}字）`, "main-btn sub", startReviewAll);
+      addButton(box, doneToday ? `もう${total}問やる` : `今日の${total}問スタート！`, "main-btn" + (doneToday ? " sub" : ""), () => withHowto("daily", startDaily));
+      if (due > 0) addButton(box, `🧨 復習だけ全部やる（${due}字）`, "main-btn sub", () => withHowto("review", startReviewAll));
       const pace = document.createElement("div");
       pace.className = "pace-row";
       pace.innerHTML = "<span>新しい字</span>";
@@ -7526,7 +7642,7 @@
       let no = 1;
       areas.forEach((ar, i) => {
         ar.no = i + 1;
-        ar.boss = { ...(i ? AREA_BOSSES[(shift + i - 1) % AREA_BOSSES.length] : BOSSES[key]), id: ar.bossId, hp: 150 + 30 * Math.min(i, 3), ks: ar.ks };
+        ar.boss = { ...(i ? AREA_BOSSES[(shift + i - 1) % AREA_BOSSES.length] : BOSSES[key]), id: ar.bossId, hp: 150 + 30 * Math.min(i, 3), ks: ar.ks, skill: bossSkillKey(key, i) };
         ar.stages.forEach(st => { st.no = no++; });
       });
       return areas;
@@ -7573,7 +7689,7 @@
         const stars = stageStars(st.id), usable = open || stars > 0;
         const b = addButton(box, "", `stage-node${stars ? " cleared" : ""}${usable ? "" : " locked"}`, () => {
           if (!usable) { showToast("前のステージをクリアすると進めるよ！"); return; }
-          startStage(st);
+          withHowto("stage", () => startStage(st));
         });
         b.innerHTML = `<span class="no">${usable ? st.no : "🔒"}</span><span><span class="chars">${st.ks.map(k => k.kanji).join("")}</span><br />
           <span class="stars">${"⭐".repeat(stars)}<span style="opacity:0.3">${"☆".repeat(3 - stars)}</span></span></span>`;
@@ -7583,10 +7699,10 @@
       const left = ar.stages.filter(s => !stageStars(s.id)).length;
       const bb = addButton(box, "", `stage-node boss${left ? " locked" : ""}`, () => {
         if (left) { showToast(`あと${left}ステージでボスに挑戦できるよ！`); return; }
-        startBoss(ar.boss);
+        withHowto("boss", () => startBoss(ar.boss));
       });
       bb.innerHTML = `<span class="no">${ar.boss.face}</span><span><span style="font-weight:900; font-size:1.08rem;">${ar.boss.name}</span><br />
-        <span style="font-size:0.82rem; color:var(--text-sub);">${left ? `🔒 あと${left}ステージ` : won ? `👑 討伐ずみ（${won}回）もう一戦！` : "⚔️ ボス戦に挑戦！"}</span></span>`;
+        <span style="font-size:0.82rem; color:var(--text-sub);">${left ? `🔒 あと${left}ステージ` : won ? `👑 討伐ずみ（${won}回）もう一戦！` : "⚔️ ボス戦に挑戦！"}</span>${ar.boss.skill ? `<br /><span style="font-size:0.78rem;">${BOSS_SKILLS[ar.boss.skill].icon} ${BOSS_SKILLS[ar.boss.skill].desc}</span>` : ""}</span>`;
     }
 
     function startStage(st) {
@@ -7616,7 +7732,8 @@
       face.textContent = boss.face;
       face.className = "boss-face";
       document.getElementById("boss-name").textContent = boss.name;
-      document.getElementById("boss-line").textContent = "「この漢字がわかるかな？」";
+      const sk = BOSS_SKILLS[boss.skill];
+      document.getElementById("boss-line").textContent = sk ? `${sk.icon} ${sk.name}：${sk.desc}` : "「この漢字がわかるかな？」";
       document.getElementById("boss-timer-track").style.display = "";
       showScreen("screen-boss");
       window.scrollTo(0, 0);
@@ -7643,19 +7760,20 @@
     function nextBossTurn() {
       clearInterval(activeTimer);
       const k = pickBossKanji(), s = session;
-      const lock = renderQuiz(document.getElementById("boss-q"), document.getElementById("boss-answers"), quizType(s.turn++), k, "", ok => bossAnswer(ok, k));
-      s.qStartTime = performance.now();
+      const lock = renderQuiz(document.getElementById("boss-q"), document.getElementById("boss-answers"), quizType(s.turn++), k, "", (ok, chosen) => bossAnswer(ok, k, false, chosen));
+      castBossSkill(s);
+      s.qStartTime = gameNow();
       const bar = document.getElementById("boss-timer");
       activeTimer = setInterval(() => {
-        const left = 1 - (performance.now() - s.qStartTime) / s.limitMs;
+        const left = 1 - (gameNow() - s.qStartTime) / s.turnLimit;
         bar.style.width = `${Math.max(0, left) * 100}%`;
         if (left <= 0) { lock(); bossAnswer(false, k, true); }
       }, 50);
     }
 
-    function bossAnswer(ok, k, timeUp = false) {
+    function bossAnswer(ok, k, timeUp = false, chosen = null) {
       clearInterval(activeTimer);
-      const s = session, ms = Math.min(s.limitMs, performance.now() - s.qStartTime);
+      const s = session, ms = Math.min(s.limitMs, gameNow() - s.qStartTime);
       const line = document.getElementById("boss-line"), face = document.getElementById("boss-face");
       s.totalAnswered++;
       s.totalMs += ms;
@@ -7665,7 +7783,8 @@
       if (ok) {
         s.correctCount++;
         s.combo++;
-        const dmg = Math.round((10 + Math.min(s.combo, 5) * 2) * (s.rush ? 1.5 : 1));
+        const guarded = s.boss.skill === "guard" && s.combo < 2;
+        const dmg = Math.round((10 + Math.min(s.combo, 5) * 2) * (s.rush ? 1.5 : 1) * (guarded ? 0.5 : 1));
         s.hp -= dmg;
         s.score += Math.round(dmg * 10 * s.mult);
         playTone("boom");
@@ -7674,7 +7793,7 @@
         face.classList.remove("hit");
         void face.offsetWidth;
         face.classList.add("hit");
-        line.textContent = `💥 ${dmg} ダメージ！`;
+        line.textContent = guarded ? `🛡️ ガードされた！ ${dmg}ダメージ。つづけて正解しよう！` : `💥 ${dmg} ダメージ！`;
         updateBossHud();
         if (s.hp <= 0) { later(bossFinisher, 900); return; }
         if (!s.rush && s.hp <= s.boss.hp * 0.4) {
@@ -7694,9 +7813,13 @@
       playTone("miss");
       triggerShake();
       line.textContent = timeUp ? "⏰ 時間切れ！ボスの攻撃！" : "👊 ボスの反撃！";
+      if (s.boss.skill === "heal" && s.hp < s.boss.hp) {
+        s.hp = Math.min(s.boss.hp, s.hp + 15);
+        line.textContent = "💚 すいとり！ ボスのHPが回復した！";
+      }
       updateBossHud();
       const ans = document.getElementById("boss-answers");
-      ans.innerHTML = `<div class="explain"><strong>こたえは【${k.kanji}】 ${getPrimaryReading(k)}</strong><br />${renderRuby(k.funny)}</div>`;
+      ans.innerHTML = `<div class="explain"><strong>こたえは【${k.kanji}】 ${getPrimaryReading(k)}</strong><br />${renderRuby(k.funny)}${chosenNote(k, chosen && chosen.length === 1 && window.KANJI_DB.getAll().some(x => x.kanji === chosen) ? "fill" : "read", chosen)}</div>`;
       addButton(ans, s.life > 0 ? "まだまだ！ ▶" : "けっかを見る ▶", "main-btn", () => (s.life > 0 ? nextBossTurn() : finishSession()));
     }
 
@@ -7709,10 +7832,10 @@
       document.getElementById("boss-q").innerHTML = `<div style="font-weight:900; color:var(--accent-yellow); font-size:1.1rem;">${k.emoji} ${getPrimaryReading(k)}</div>
         <div style="font-size:0.86rem; line-height:1.7;">${renderRuby(k.sentence)}</div>`;
       const box = document.getElementById("boss-answers");
-      const t0 = performance.now();
+      const t0 = gameNow();
       mountTracer(box, k, r => {
         if (!r.passed) { later(bossFinisher, 700); return; }
-        recordAnswer(k, r.misses <= Math.ceil(r.total / 4), performance.now() - t0, 0);
+        recordAnswer(k, r.misses <= Math.ceil(r.total / 4), gameNow() - t0, 0);
         s.score += Math.round((r.unaided ? 500 : 300) * s.mult);
         later(bossDown, 700);
       });
@@ -7740,7 +7863,11 @@
     function applyCourseResult(acc) {
       const s = session;
       const out = { msg: "", rankCap: null, again: "🔁 もう一度あそぶ", onAgain: lastStart };
-      if (s.mode === "daily") {
+      if (s.mode === "review") {
+        const left = getDueList().length;
+        out.msg = left ? `復習 ${s.total}字 おわり！ のこり${left}字` : "🎉 たまっていた復習が ぜんぶ おわった！";
+        out.again = left ? `🧨 つづけて復習する（のこり${left}字）` : null;
+      } else if (s.mode === "daily") {
         out.msg = completeDaily();
         out.again = null;
       } else if (s.mode === "stage") {
@@ -7847,7 +7974,7 @@
       if (!s.baseMult) s.baseMult = s.mult;
       s.run = ok ? (s.run || 0) + 1 : 0;
       const on = s.run >= 5;
-      if (on && !s.fever) { showToast("🔥 フィーバー突入！ スコア2倍！"); playTone("win"); addMission("fever"); }
+      if (on && !s.fever) { showToast("🔥 フィーバー突入！ スコア2倍！"); playTone("fever"); addMission("fever"); }
       s.fever = on;
       s.mult = s.baseMult * (on ? 2 : 1);
       document.getElementById("app").classList.toggle("fever", on);
@@ -7882,7 +8009,7 @@
       const diff = saveData.settings.difficulty;
       session = {
         mode: "juku", score: 0, combo: 0, correctCount: 0, totalAnswered: 0, totalMs: 0, mistakes: [], mult: DIFF_CONFIG[diff].mult,
-        words: jukugoPool(), recent: [], endAt: performance.now() + { slow: 90, normal: 60, fast: 45 }[diff] * 1000, made: []
+        words: jukugoPool(), recent: [], endAt: gameNow() + { slow: 90, normal: 60, fast: 45 }[diff] * 1000, made: []
       };
       document.getElementById("juku-made").innerHTML = "";
       showScreen("screen-juku");
@@ -7891,11 +8018,19 @@
       startCountdown("juku-time");
     }
 
+    // のこり5秒からカチカチ鳴らす
+    function lastSeconds(left) {
+      const n = Math.ceil(left);
+      if (n > 0 && n <= 5 && session.tickAt !== n) { session.tickAt = n; playTone("tick"); }
+      if (n > 5) session.tickAt = 0;
+    }
+
     function startCountdown(id) {
       const s = session, el = document.getElementById(id);
       const tick = () => {
-        const left = Math.max(0, (s.endAt - performance.now()) / 1000);
+        const left = Math.max(0, (s.endAt - gameNow()) / 1000);
         el.textContent = Math.ceil(left);
+        lastSeconds(left);
         if (left <= 0) { clearInterval(activeTimer); finishSession(); }
       };
       tick();
@@ -7942,7 +8077,7 @@
       const [a, b] = (goal.length ? goal : pairs)[Math.floor(Math.random() * (goal.length || pairs.length))];
       s.target = s.tiles[a] + s.tiles[b];
       document.getElementById("juku-target").textContent = WORD_MAP.get(s.target);
-      s.qStartTime = performance.now();
+      s.qStartTime = gameNow();
       updateJukuHud();
     }
 
@@ -7979,14 +8114,14 @@
         updateJukuHud();
         return;
       }
-      const hit = w === s.target, read = WORD_MAP.get(w), ms = performance.now() - s.qStartTime;
+      const hit = w === s.target, read = WORD_MAP.get(w), ms = gameNow() - s.qStartTime;
       s.totalAnswered++;
       s.correctCount++;
       s.combo++;
       s.totalMs += ms;
       // 使った漢字は「見つけた」記録にする（読みの証拠としては弱いので復習間隔は伸ばさない）
       bumpStreak(true);
-      window.KANJI_DB.getAll().forEach(k => { if (k.kanji === w[0] || k.kanji === w[1]) recordAnswer(k, true, ms, 0, true, true); });
+      window.KANJI_DB.getAll().filter(k => k.kanji === w[0] || k.kanji === w[1]).forEach((k, n) => recordAnswer(k, true, ms, 0, true, true, n > 0)); // 1語＝1問として数える
       s.score += Math.round((hit ? 120 : 60) * s.mult + s.combo * 15);
       addMission("words");
       [i, j].forEach(n => {
@@ -8013,7 +8148,7 @@
       const diff = saveData.settings.difficulty;
       session = {
         mode: "odd", score: 0, combo: 0, correctCount: 0, totalAnswered: 0, totalMs: 0, mistakes: [], mult: DIFF_CONFIG[diff].mult,
-        level: 1, endAt: performance.now() + { slow: 60, normal: 45, fast: 30 }[diff] * 1000, bag: []
+        level: 1, endAt: gameNow() + { slow: 60, normal: 45, fast: 30 }[diff] * 1000, bag: []
       };
       document.getElementById("odd-msg").textContent = "よーく見て、ちがう字をタップ！";
       showScreen("screen-odd");
@@ -8041,7 +8176,7 @@
         const b = addButton(grid, (i === at ? other : base).kanji, "odd-tile", () => tapOdd(i === at, b));
         b.style.fontSize = `${[0, 0, 0, 3.4, 2.6, 2.1, 1.75][n]}rem`;
       }
-      s.qStartTime = performance.now();
+      s.qStartTime = gameNow();
       document.getElementById("odd-level").textContent = s.level;
       document.getElementById("odd-score").textContent = s.score;
     }
@@ -8066,7 +8201,7 @@
       s.correctCount++;
       s.combo++;
       s.level++;
-      const ms = performance.now() - s.qStartTime;
+      const ms = gameNow() - s.qStartTime;
       s.totalMs += ms;
       s.score += Math.round((90 + s.level * 10 + Math.max(0, 5000 - ms) / 50) * s.mult);
       addMission("odd");
@@ -8084,7 +8219,6 @@
        v5-D. 2人対戦（向かい合わせ）
        ===================================================================== */
     let duel = null;
-    const DUEL_GOAL = 5;
 
     function openDuel() {
       stopAllLoops();
@@ -8097,6 +8231,14 @@
           addButton(box, m.label, "select-chip" + (st.duel[p] === m.key ? " selected" : ""), () => { st.duel[p] = m.key; persistSave(); openDuel(); });
         });
       });
+      const rule = st.duelRule || (st.duelRule = { goal: 5, type: "mix" });
+      const choices = (id, key, list) => {
+        const box = document.getElementById(id);
+        box.innerHTML = "";
+        list.forEach(([v, t]) => addButton(box, t, "select-chip" + (rule[key] === v ? " selected" : ""), () => { rule[key] = v; persistSave(); openDuel(); }));
+      };
+      choices("duel-goal", "goal", [[3, "3問差（みじかい）"], [5, "5問差（ふつう）"], [7, "7問差（じっくり）"]]);
+      choices("duel-type", "type", [["mix", "まぜる"], ["fill", "漢字えらび"], ["read", "読みえらび"]]);
       showScreen("screen-duelset");
     }
 
@@ -8106,7 +8248,7 @@
       box.innerHTML = `<div class="duel-side p2"></div><div class="duel-mid"><span class="pips"></span><span class="spot">${getCurrentSkin().icon}</span><button aria-label="対戦をやめる">✕</button></div><div class="duel-side p1"></div>`;
       box.querySelector(".duel-mid button").onclick = closeDuel;
       box.classList.add("open");
-      duel = { pos: 0, over: false, wins: [0, 0], sides: [".p1", ".p2"].map((c, i) => ({ el: box.querySelector(c), key: saveData.settings.duel[i], bag: [], turn: i, score: 0 })) };
+      duel = { goal: saveData.settings.duelRule.goal, type: saveData.settings.duelRule.type, pos: 0, over: false, wins: [0, 0], sides: [".p1", ".p2"].map((c, i) => ({ el: box.querySelector(c), key: saveData.settings.duel[i], bag: [], turn: i, score: 0 })) };
       duel.sides.forEach((_, i) => duelQuestion(i));
       drawDuel();
     }
@@ -8119,8 +8261,8 @@
 
     function drawDuel() {
       const mid = document.querySelector("#duel .duel-mid"), h = document.querySelector("#duel .duel-side").clientHeight;
-      mid.querySelector(".spot").style.transform = `translate(-50%, calc(-50% + ${duel.pos * h / DUEL_GOAL * 0.12}px)) scale(${1 + Math.abs(duel.pos) * 0.12})`;
-      const need = p => DUEL_GOAL - (p ? duel.pos : -duel.pos);
+      mid.querySelector(".spot").style.transform = `translate(-50%, calc(-50% + ${duel.pos * h / duel.goal * 0.12}px)) scale(${1 + Math.abs(duel.pos) * 0.12})`;
+      const need = p => duel.goal - (p ? duel.pos : -duel.pos);
       mid.querySelector(".pips").innerHTML = `🔴 あと${need(1)}<br>🔵 あと${need(0)}`;
     }
 
@@ -8128,7 +8270,7 @@
     function duelQuestion(i) {
       const d = duel, sd = d.sides[i];
       if (!sd.bag.length) sd.bag = shuffle(window.KANJI_DB.getByKey(sd.key));
-      const k = sd.bag.pop(), fill = sd.turn++ % 2 === 0, ans = fill ? k.kanji : getPrimaryReading(k);
+      const k = sd.bag.pop(), fill = d.type === "mix" ? sd.turn++ % 2 === 0 : d.type === "fill", ans = fill ? k.kanji : getPrimaryReading(k);
       sd.el.classList.remove("frozen");
       sd.el.innerHTML = `<div class="duel-q">${fill ? `${k.emoji} ${renderRuby(k.sentence)}` : `<b>${k.kanji}</b>読みかたは？`}</div><div class="duel-opts"></div>`;
       const opts = sd.el.querySelector(".duel-opts");
@@ -8149,7 +8291,7 @@
             const r = b.getBoundingClientRect();
             spawnExplosion(r.left + r.width / 2, r.top + r.height / 2, null, 14);
             drawDuel();
-            if (Math.abs(d.pos) >= DUEL_GOAL) { duelOver(i); return; }
+            if (Math.abs(d.pos) >= duel.goal) { duelOver(i); return; }
           } else sd.el.classList.add("frozen");
           setTimeout(() => { if (duel === d && !d.over) duelQuestion(i); }, ok ? 450 : 1900);
         });
@@ -8194,7 +8336,7 @@
       } else if (acc >= 40) {
         rank = "B"; title = "かけだしボンバー";
       }
-      const isCourse = ["daily", "stage", "boss", "trace"].includes(session.mode);
+      const isCourse = ["daily", "review", "weak", "stage", "boss", "trace"].includes(session.mode);
       if (isCourse && acc === 100) { rank = "SS"; title = "パーフェクトボンバー！"; } // じっくり型は速さを問わない
       const extra = applyCourseResult(acc);
       addMission("games");
@@ -8307,6 +8449,7 @@
       document.getElementById("zukan-rate-text").textContent = `${unlocked} / ${scope.length}字 (${pct}%)`;
       document.getElementById("zukan-rate-bar").style.width = `${pct}%`;
 
+      renderRewards();
       zukanFilteredCache = scope.filter(k => {
         const st = saveData.progress[k.id];
         const rk = getCardRank(st);
@@ -8488,65 +8631,24 @@
     }
 
     /* =====================================================================
-       14.5 復習専用モード／セーブコード／保護者レポート（v3追加）
+       14.5 復習専用モード／セーブコード／保護者レポート（v3追加、v4で extras.js に拡張）
        ===================================================================== */
+    // 期限がきた復習を全部出す。長くなりすぎないよう20問ずつ区切り、つづけて次へ進める
+    const REVIEW_CHUNK = 20;
     function startReviewAll() {
       const due = getDueList();
       if (!due.length) { showToast("復習の漢字はありません！"); return; }
       lastStart = () => startReviewAll();
-      const items = due.map((k, i) => ({ type: i % 3 === 2 && canAsk(k, "trace") ? "trace" : quizType(i), k }));
+      const items = due.slice(0, REVIEW_CHUNK).map((k, i) => ({ type: bestType(k, i), k }));
       startCourse({ mode: "review", title: "復習ボム", items, requeue: true });
     }
 
-    function openSaveModal() {
-      document.getElementById("save-code-out").value =
-        "KB1:" + btoa(unescape(encodeURIComponent(JSON.stringify(saveData))));
-      document.getElementById("save-status").textContent = "";
-      document.getElementById("save-modal").classList.add("open");
-    }
     function closeSaveModal() { document.getElementById("save-modal").classList.remove("open"); }
     async function copySaveCode() {
       const ta = document.getElementById("save-code-out");
       try { await navigator.clipboard.writeText(ta.value); }
       catch (e) { ta.select(); document.execCommand("copy"); }
       document.getElementById("save-status").textContent = "✅ コピーしました。安全な場所に保管してください。";
-    }
-    function restoreSaveCode() {
-      const raw = document.getElementById("save-code-in").value.trim();
-      const status = document.getElementById("save-status");
-      try {
-        const obj = JSON.parse(decodeURIComponent(escape(atob(raw.replace(/^KB1:/, "")))));
-        if (!obj || typeof obj !== "object" || !obj.settings || !obj.progress) throw new Error("bad");
-        localStorage.setItem(SAVE_KEY, JSON.stringify(obj));
-        status.textContent = "✅ 復元しました。画面を読み直します…";
-        setTimeout(() => location.reload(), 700);
-      } catch (e) {
-        status.textContent = "⚠️ コードが読み取れませんでした。全文を貼れているか確認してください。";
-      }
-    }
-
-    function weekLog() {
-      const now = new Date(), start = -((now.getDay() + 6) % 7);
-      const out = { a: 0, c: 0, f: 0, days: 0 };
-      for (let i = 0; i < 7; i++) {
-        const L = saveData.log[dayStr(start + i)];
-        if (L) { out.a += L.a; out.c += L.c; out.f += L.f; if (L.a > 0) out.days += 1; }
-      }
-      return out;
-    }
-    function openReportModal() {
-      const w = weekLog();
-      const acc = w.a ? Math.round(w.c / w.a * 100) : 0;
-      const seen = window.KANJI_DB.getAll().filter(isSeen).length;
-      const weak = getWeakKanjiList().slice(0, 10);
-      const weakText = weak.length ? weak.map(k => `${k.kanji}（${getPrimaryReading(k)}）`).join("、") : "なし（すごい！）";
-      document.getElementById("report-content").innerHTML =
-        `今週の回答：<b>${w.a}問</b>　正答率：<b>${acc}%</b><br>` +
-        `学習した日：<b>${w.days}日</b>　連続記録：<b>${dailyStreak()}日</b><br>` +
-        `新しく覚えた漢字：<b>${w.f}字</b>　図鑑の発見：<b>${seen} / 2,136字</b><br>` +
-        `にがて字トップ10：<b>${weakText}</b>`;
-      drawReportCanvas({ w, acc, seen, weakText });
-      document.getElementById("report-modal").classList.add("open");
     }
     function closeReportModal() { document.getElementById("report-modal").classList.remove("open"); }
     function drawReportCanvas(r) {
@@ -8555,11 +8657,11 @@
       ctx.fillStyle = "#ffd54f"; ctx.font = "900 52px sans-serif"; ctx.textAlign = "center";
       ctx.fillText("💣 漢字ボンバー", cv.width / 2, 110);
       ctx.fillStyle = "#ffffff"; ctx.font = "700 38px sans-serif";
-      ctx.fillText("今週の学習レポート", cv.width / 2, 180);
+      ctx.fillText(`学習レポート（${md(r.w.from)}〜${md(r.w.to)}）`, cv.width / 2, 180);
       ctx.font = "500 34px sans-serif"; ctx.textAlign = "left";
       const lines = [
-        `回答数　　${r.w.a}問`, `正答率　　${r.acc}%`, `学習した日　${r.w.days}日`,
-        `連続記録　${dailyStreak()}日`, `新しい漢字　${r.w.f}字`, `図鑑の発見　${r.seen} / 2,136字`
+        `回答数　　${r.w.a}問`, `正答率　　${r.acc}%`, `学習時間　${r.min}分`, `学習した日　${r.w.days}日`,
+        `連続記録　${dailyStreak()}日`, `はじめて正解した漢字　${r.w.f}字`, `図鑑の発見　${r.seen} / 2,136字`
       ];
       lines.forEach((t, i) => ctx.fillText(t, 90, 290 + i * 78));
       ctx.fillStyle = "#ffd54f"; ctx.font = "700 34px sans-serif";
@@ -8582,7 +8684,7 @@
     }
 
     /* =====================================================================
-       15. 追加漢字JS読み込み機能（全2,136字拡張対応）
+       15. 追加漢字JS読み込み機能（漢字の入れ替え）
        ===================================================================== */
     function openImportModal() {
       document.getElementById("import-status").textContent = "";
@@ -8625,12 +8727,583 @@
       window.addEventListener("load", () => { navigator.serviceWorker.register("sw.js").catch(() => {}); });
     }
     window.onload = function () {
-      fxLoop();
       renderGradeChips();
       renderDailyPanel();
       selectDiff(saveData.settings.difficulty);
       updateTopBar();
+      applyEasyText();
+      if (isFirstRun) showWelcome();
+      if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {}); // 記録を消されにくくする
     };
-  </script>
+  
+    /* =====================================================================
+       v4-A. 音（効果音・BGM・振動）。すべてその場で合成し、音声ファイルは使わない
+       ===================================================================== */
+    let audioCtx = null, noiseBuf = null, bgmGain = null, bgmTimer = null;
+
+    function getAudio() {
+      if (!audioCtx) {
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        noiseBuf = audioCtx.createBuffer(1, audioCtx.sampleRate * 0.6, audioCtx.sampleRate);
+        const d = noiseBuf.getChannelData(0);
+        for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+      }
+      if (audioCtx.state === "suspended" && !document.hidden) audioCtx.resume();
+      return audioCtx;
+    }
+
+    function beep(wave, f1, f2, dur, vol = 0.2, delay = 0, out = null) {
+      const ctx = audioCtx, t = ctx.currentTime + delay, osc = ctx.createOscillator(), gain = ctx.createGain();
+      osc.type = wave;
+      osc.connect(gain);
+      gain.connect(out || ctx.destination);
+      osc.frequency.setValueAtTime(f1, t);
+      osc.frequency.exponentialRampToValueAtTime(Math.max(20, f2), t + dur);
+      gain.gain.setValueAtTime(0.0001, t);
+      gain.gain.exponentialRampToValueAtTime(vol, t + 0.008);
+      gain.gain.exponentialRampToValueAtTime(0.0008, t + dur);
+      osc.start(t);
+      osc.stop(t + dur + 0.03);
+    }
+
+    // 爆発の「ドン・パラパラ」
+    function burst(dur, vol, from, to, delay = 0) {
+      const ctx = audioCtx, t = ctx.currentTime + delay, src = ctx.createBufferSource(), lp = ctx.createBiquadFilter(), gain = ctx.createGain();
+      src.buffer = noiseBuf;
+      lp.type = "lowpass";
+      lp.frequency.setValueAtTime(from, t);
+      lp.frequency.exponentialRampToValueAtTime(to, t + dur);
+      gain.gain.setValueAtTime(vol, t);
+      gain.gain.exponentialRampToValueAtTime(0.0008, t + dur);
+      src.connect(lp); lp.connect(gain); gain.connect(ctx.destination);
+      src.start(t);
+      src.stop(t + dur + 0.02);
+    }
+
+    function buzz(pattern) {
+      if (!saveData.settings.vibration || !navigator.vibrate) return;
+      try { navigator.vibrate(pattern); } catch (e) {}
+    }
+
+    function playTone(type) {
+      if (type === "boom" || type === "combine") buzz(25);
+      else if (type === "miss") buzz([40, 40, 40]);
+      if (!saveData.settings.soundEnabled) return;
+      try {
+        getAudio();
+        // 連続正解が続くほど音が高くなる（ドレミソラの音階）
+        const step = session && !session.ended ? Math.min(9, Math.max(0, (session.run || 1) - 1)) : 0;
+        const up = Math.pow(2, [0, 2, 4, 7, 9, 12, 14, 16, 19, 21][step] / 12);
+        if (type === "boom") {
+          burst(0.42, 0.34, 2600, 120);
+          beep("sine", 150, 38, 0.32, 0.34);
+          beep("triangle", 523 * up, 523 * up, 0.16, 0.14, 0.02);
+          beep("triangle", 784 * up, 784 * up, 0.22, 0.12, 0.09);
+        }
+        else if (type === "swipe") beep("triangle", 420, 780, 0.1, 0.14);
+        else if (type === "hit") { beep("sine", 620 * up, 1100 * up, 0.14, 0.2); burst(0.16, 0.12, 4200, 700); }
+        else if (type === "combine") {
+          burst(0.4, 0.22, 3200, 160, 0.16);
+          [523, 659, 784, 1046].forEach((f, i) => beep("triangle", f, f, 0.2, 0.15, i * 0.06));
+        }
+        else if (type === "miss") { beep("square", 190, 150, 0.13, 0.09); beep("square", 140, 95, 0.22, 0.1, 0.13); }
+        else if (type === "tick") beep("square", 1150, 1150, 0.04, 0.05);
+        else if (type === "tap") beep("sine", 660, 720, 0.05, 0.08);
+        else if (type === "fever") [392, 523, 659, 784, 1046, 1318].forEach((f, i) => beep("sawtooth", f, f, 0.16, 0.07, i * 0.05));
+        else if (type === "gift") [784, 988, 1175, 1568].forEach((f, i) => beep("sine", f, f, 0.3, 0.14, i * 0.09));
+        else if (type === "win") {
+          [[523, 0], [523, 0.12], [523, 0.24], [784, 0.36], [659, 0.56], [784, 0.68], [1046, 0.8]].forEach(([f, d]) => {
+            beep("triangle", f, f, d === 0.8 ? 0.6 : 0.16, 0.15, d);
+            beep("square", f / 2, f / 2, d === 0.8 ? 0.5 : 0.12, 0.035, d);
+          });
+        }
+      } catch (e) {}
+    }
+
+    /* ---- BGM（この作品のためのオリジナル。0＝休み、数字は半音） ---- */
+    const BGM = {
+      home:   { bpm: 104, lead: [12, 0, 16, 0, 19, 0, 16, 0, 14, 0, 17, 0, 21, 0, 17, 0, 12, 0, 16, 19, 24, 0, 19, 0, 17, 16, 14, 0, 12, 0, 0, 0], bass: [0, 5, 0, 7] },
+      game:   { bpm: 132, lead: [12, 12, 0, 19, 0, 16, 0, 12, 14, 14, 0, 21, 0, 17, 0, 14, 16, 0, 19, 24, 0, 23, 19, 0, 21, 0, 17, 0, 14, 0, 16, 0], bass: [0, 2, 4, 5] },
+      battle: { bpm: 150, lead: [9, 0, 9, 12, 0, 16, 0, 15, 9, 0, 9, 14, 0, 17, 0, 16, 21, 0, 20, 0, 16, 0, 12, 0, 14, 16, 17, 0, 16, 0, 11, 0], bass: [9, 9, 2, 4] }
+    };
+    let bgmStep = 0, bgmNext = 0;
+
+    function bgmTrack() {
+      if (!session || session.ended) return "home";
+      return session.mode === "boss" ? "battle" : ["daily", "review", "weak", "stage", "trace"].includes(session.mode) ? "home" : "game";
+    }
+
+    function updateBgm() {
+      const want = saveData.settings.bgmEnabled && !document.hidden;
+      if (!want) {
+        clearInterval(bgmTimer);
+        bgmTimer = null;
+        return;
+      }
+      if (bgmTimer) return;
+      try {
+        getAudio();
+        if (!bgmGain) { bgmGain = audioCtx.createGain(); bgmGain.connect(audioCtx.destination); }
+        bgmNext = audioCtx.currentTime + 0.1;
+        bgmTimer = setInterval(() => {
+          if (audioCtx.state !== "running") return;
+          const talking = window.speechSynthesis && speechSynthesis.speaking;
+          bgmGain.gain.setTargetAtTime(talking || pauseAt !== null ? 0.12 : 0.5, audioCtx.currentTime, 0.08); // 読み上げ中は小さくする
+          if (bgmNext < audioCtx.currentTime - 0.5) bgmNext = audioCtx.currentTime + 0.05;
+          while (bgmNext < audioCtx.currentTime + 0.25) {
+            const t = BGM[bgmTrack()], len = 60 / t.bpm / 2, i = bgmStep % 32, at = bgmNext - audioCtx.currentTime;
+            const hz = n => 261.63 * Math.pow(2, n / 12);
+            if (t.lead[i]) beep("triangle", hz(t.lead[i]), hz(t.lead[i]), len * 1.5, 0.07, at, bgmGain);
+            const root = t.bass[Math.floor(i / 8)] - 24;
+            if (i % 2 === 0) beep("sine", hz(root + (i % 8 === 4 ? 7 : 0)), hz(root + (i % 8 === 4 ? 7 : 0)), len * 1.6, 0.13, at, bgmGain);
+            bgmStep++;
+            bgmNext += len;
+          }
+        }, 80);
+      } catch (e) {}
+    }
+    // ブラウザは最初に画面をさわるまで音を出せない
+    window.addEventListener("pointerdown", updateBgm);
+
+    /* =====================================================================
+       v4-B. 一時停止（アプリを切りかえたときも自動で止まる）
+       ===================================================================== */
+    const isPlaying = () => !!session && !session.ended && !session.finished;
+
+    function openPause(auto = false) {
+      if (!isPlaying()) { if (!auto) goHome(); return; }
+      if (pauseAt === null) pauseAt = performance.now();
+      if (window.speechSynthesis) speechSynthesis.cancel();
+      document.getElementById("pause-modal").classList.add("open");
+    }
+    function resumeClock() {
+      if (pauseAt !== null) { pauseShift += performance.now() - pauseAt; pauseAt = null; }
+      document.getElementById("pause-modal").classList.remove("open");
+    }
+    function quitFromPause() {
+      const toMap = session && (session.mode === "stage" || session.mode === "boss");
+      resumeClock();
+      if (toMap) openMap(); else goHome();
+    }
+    function howtoFromPause() { showHowto(session.mode); }
+
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden) { flushPending(); openPause(true); }
+      updateBgm();
+    });
+    window.addEventListener("pagehide", flushPending);
+
+    /* =====================================================================
+       v4-C. あそびかた・はじめての案内
+       ===================================================================== */
+    const HOWTO = {
+      daily:     ["🧨", "今日のボム", ["まいにち すこしずつ おぼえる コースだよ", "まちがえた字は、かたちを変えて もういちど出てくる", "つづけるほど コインが ふえる！"]],
+      review:    ["🧨", "復習ボム", ["わすれそうな字を 20問ずつ 出すよ", "まちがえても だいじょうぶ。さいごに もういちど出てくる"]],
+      weak:      ["🔥", "にがて特訓", ["にがてな字だけを れんしゅうするよ", "漢字えらび → 読みえらびの 順に 出てくる"]],
+      stage:     ["🗺️", "ステージ", ["あたらしい字を おぼえてから、クイズに ちょうせん", "60%いじょう 正解で クリア。まちがいが すくないほど ⭐が ふえる"]],
+      boss:      ["👿", "ボス戦", ["正解すると ダメージ！ つづけて正解すると もっと強い", "まちがいや 時間切れで ❤️が 1つへる", "さいごは 漢字を 書いて とどめ！"]],
+      juku:      ["🈴", "熟語ボンバー", ["漢字を 2つ、読む順に タップ", "上の「ねらい」の熟語を つくると とくてん2倍", "ほかの熟語でも 正解になるよ"]],
+      odd:       ["👀", "まちがいさがしボム", ["1つだけ ちがう漢字を さがして タップ", "まちがえると 時間が 3秒へる", "見つけるほど 字が ふえていく！"]],
+      fuse:      ["🧨", "導火線ボンバー", ["火が とどくまえに 4つから えらぼう", "はやく こたえるほど とくてんが 高い"]],
+      swipe:     ["⚡", "スワイプボンバー", ["読みかたが 合っていたら 右、ちがったら 左へ", "カードを ゆびで うごかすか、下のボタンを おしてね"]],
+      meteor:    ["☄️", "メテオボンバー", ["下に出る「よみ」と 同じ漢字を タップ", "赤い線より 下で うつと とくてん2倍", "地面に おちると ❤️が 1つへる"]],
+      parts:     ["🧩", "合体パーツボンバー", ["下の部品を 順番に タップして 漢字を つくろう", "まちがえたら「やりなおす」で もどせるよ"]],
+      detective: ["🕵️", "イメチェン探偵ボム", ["ヒントを 読んで、あてはまる漢字を 9つから さがそう"]],
+      trace:     ["✏️", "なぞり書きボンバー", ["オレンジの線を ①から順に ゆびで なぞろう", "書き順や 向きが ちがうと おしえてくれる", "「お手本なし」で 書けたら ボーナス！"]],
+      duel:      ["⚔️", "2人で対戦", ["スマホを まん中に おいて、向かいあって すわろう", "正解すると 爆弾が あいてに 近づく", "まちがえると すこしのあいだ うごけない"]]
+    };
+
+    function showHowto(mode, onStart = null) {
+      const [icon, title, steps] = HOWTO[mode] || HOWTO.daily;
+      const box = document.getElementById("howto-body");
+      box.innerHTML = `<div class="howto-icon">${icon}</div><h3>${title}</h3>
+        <ol class="howto-steps">${steps.map(t => `<li>${t}</li>`).join("")}</ol>`;
+      addButton(box, onStart ? "はじめる ▶" : "わかった！", "main-btn", () => {
+        closeHowto();
+        if (onStart) onStart();
+      });
+      if (window.speechSynthesis && saveData.settings.voiceEnabled) addButton(box, "🗣️ 読んでもらう", "say-btn", () => speak(steps.join("。")));
+      document.getElementById("howto-modal").classList.add("open");
+    }
+    function closeHowto() {
+      if (window.speechSynthesis) speechSynthesis.cancel();
+      document.getElementById("howto-modal").classList.remove("open");
+    }
+
+    // はじめて遊ぶゲームだけ、先に遊び方を見せる
+    function withHowto(mode, start) {
+      if (saveData.howto[mode]) { start(); return; }
+      showHowto(mode, () => { saveData.howto[mode] = 1; persistSave(); start(); });
+    }
+    const LAUNCH = {
+      fuse: () => startFuseGame(), swipe: () => startSwipeGame(), meteor: () => startMeteorGame(), parts: () => startPartsGame(),
+      detective: () => startDetectiveGame(), trace: () => startTraceGame(), juku: () => startJukuGame(), odd: () => startOddGame(), duel: () => openDuel()
+    };
+    const launch = mode => withHowto(mode, LAUNCH[mode]);
+
+    function openHowtoList() {
+      const box = document.getElementById("howto-body");
+      box.innerHTML = `<h3 style="margin-top:0;">❓ あそびかた</h3><div class="howto-list"></div>`;
+      const list = box.querySelector(".howto-list");
+      Object.keys(HOWTO).forEach(m => addButton(list, `${HOWTO[m][0]} ${HOWTO[m][1]}`, "main-btn sub", () => showHowto(m)));
+      document.getElementById("howto-modal").classList.add("open");
+    }
+
+    function showWelcome() {
+      const box = document.getElementById("welcome-grades");
+      box.innerHTML = "";
+      window.KANJI_DB.getSummary().forEach(m => addButton(box, m.label, "select-chip", () => {
+        document.getElementById("welcome-modal").classList.remove("open");
+        selectPool(m.key);
+        renderGradeChips();
+        showToast(`${m.label}からスタート！ あとで いつでも変えられるよ`);
+      }));
+      document.getElementById("welcome-modal").classList.add("open");
+    }
+
+    /* =====================================================================
+       v4-D. 設定
+       ===================================================================== */
+    const SETTING_ROWS = [
+      ["rubyEnabled", "ふりがな", "漢字の上に読みを出す"],
+      ["soundEnabled", "効果音", "爆発や正解の音"],
+      ["voiceEnabled", "読み上げ", "正解の読みや例文を声で読む"],
+      ["bgmEnabled", "音楽", "うしろで流れる曲"],
+      ["vibration", "ふるえる", "正解・まちがいで端末がふるえる（対応する端末だけ）"],
+      ["calmMotion", "うごきをへらす", "画面のゆれと爆発をひかえめにする"]
+    ];
+
+    function openSettings() {
+      const box = document.getElementById("settings-list");
+      box.innerHTML = "";
+      SETTING_ROWS.forEach(([key, label, desc]) => {
+        const on = saveData.settings[key];
+        const b = addButton(box, "", "setting-row" + (on ? " on" : ""), () => {
+          saveData.settings[key] = !saveData.settings[key];
+          persistSave();
+          if (key === "voiceEnabled") { if (saveData.settings.voiceEnabled) speak("よみあげ、オン"); else if (window.speechSynthesis) speechSynthesis.cancel(); }
+          updateBgm();
+          playTone("tap");
+          openSettings();
+        });
+        b.setAttribute("aria-pressed", String(!!on));
+        b.innerHTML = `<span><b>${label}</b><small>${desc}</small></span><i>${on ? "オン" : "オフ"}</i>`;
+      });
+      const easy = document.createElement("div");
+      easy.className = "setting-easy";
+      easy.innerHTML = "<b>画面のことばをひらがなに</b><small>「じどう」は、小学1・2年をえらんだときだけ ひらがなになります</small>";
+      const row = document.createElement("div");
+      row.className = "pace-row";
+      [["auto", "じどう"], ["on", "オン"], ["off", "オフ"]].forEach(([v, t]) => addButton(row, t, saveData.settings.easyText === v ? "on" : "", () => {
+        saveData.settings.easyText = v;
+        persistSave();
+        applyEasyText();
+        openSettings();
+      }));
+      easy.appendChild(row);
+      box.appendChild(easy);
+      document.getElementById("settings-modal").classList.add("open");
+    }
+    const closeSettings = () => document.getElementById("settings-modal").classList.remove("open");
+
+    /* ---- 画面のことばをひらがなにする（漢字の問題そのものには手をつけない） ---- */
+    const EASY_WORDS = {
+      "今日のボム": "きょうのボム", "今日の": "きょうの", "今日": "きょう", "問スタート": "もん スタート", "問 正解する": "もん せいかいする", "新しい漢字": "あたらしい かんじ", "新しい字": "あたらしい字", "日連続": "日れんぞく",
+      "復習だけ全部やる": "ふくしゅうだけ ぜんぶやる", "復習": "ふくしゅう", "全部": "ぜんぶ", "討伐": "とうばつ", "倒": "たお", "漢字図鑑": "かんじずかん", "図鑑": "ずかん", "熟語": "じゅくご", "導火線": "どうかせん",
+      "合体": "がったい", "部品": "ぶひん", "探偵": "たんてい", "対戦": "たいせん", "向かい合って": "むかいあって", "向かい": "むかい", "爆弾": "ばくだん", "爆発": "ばくはつ", "大爆発": "だいばくはつ", "親子": "おやこ", "押し合い": "おしあい",
+      "学年・モード": "がくねん・モード", "学年": "がくねん", "小学": "しょうがく", "中学・初級": "ちゅうがく・しょきゅう", "中学・中級": "ちゅうがく・ちゅうきゅう", "中学・上級": "ちゅうがく・じょうきゅう", "初級": "しょきゅう", "標準": "ひょうじゅん", "上級": "じょうきゅう",
+      "全問": "ぜんもん", "苦手": "にがて", "弱点を集中爆破": "にがてを しゅうちゅう ばくは", "弱点総攻撃": "にがて そうこうげき", "弱点": "にがて", "着せ替え": "きせかえ", "追加": "ついか", "読込": "よみこみ", "遊び方": "あそびかた", "設定": "せってい", "効果音": "こうかおん", "音楽": "おんがく", "読み上げ": "よみあげ",
+      "連続ターボ": "れんぞくターボ", "連続": "れんぞく", "時間切れ": "じかんぎれ", "時間": "じかん", "入る漢字": "はいる漢字", "読みかた": "よみかた", "書き順": "かきじゅん", "正解": "せいかい", "選択肢": "えらぶところ", "挑戦": "ちょうせん", "成功": "せいこう", "達成": "たっせい", "獲得": "ゲット", "正答率": "せいとうりつ", "平均": "へいきん", "自己ベスト更新": "じこベスト こうしん",
+      "お手本": "おてほん", "発見済み": "みつけた", "未発見": "まだ", "発見": "はっけん", "表示": "ひょうじ", "所持": "もっている", "装備中": "つかってる", "装備する": "つかう", "全9区分": "ぜんぶで", "収録": "しゅうろく", "称号": "しょうごう", "お守り": "おまもり", "回復": "かいふく", "反撃": "はんげき", "攻撃": "こうげき", "手前の人": "てまえの人",
+      "今回": "こんかい", "注意報": "ちゅういほう", "画目": "かくめ", "画": "かく", "一時停止": "ひとやすみ", "丸暗記": "まるあんき", "面白": "おもしろ", "爆破": "ばくは", "派手": "はで", "火が届く前に": "火が とどくまえに", "解除": "かいじょ", "漢字を迎撃": "漢字を うて", "降ってくる": "ふってくる", "仕分け": "わけよう", "正しい": "ただしい", "見つけろ": "みつけろ", "作れ": "つくれ", "集めて": "あつめて", "漢字": "かんじ", "習得度": "おぼえたどあい", "達人": "たつじん", "全問クリア": "ぜんもんクリア", "音速": "おんそく"
+    };
+    const EASY_RE = new RegExp(Object.keys(EASY_WORDS).sort((a, b) => b.length - a.length).join("|"), "g");
+    // 問題や漢字データが入る場所。ここは変えない
+    const EASY_SKIP = "ruby,textarea,input,script,style,.quiz-sentence,.q-kanji,.bomb-circle,.swipe-kanji,.swipe-reading,.meteor-bomb,.opt-btn,.detective-btn,.part-btn,.part-slot,.juku-tile,.odd-tile,.made,.chars,.zukan-char,.mistake-card,.explain,.duel-q,.duel-opts,#odd-msg,#hook-banner,#modal-content,#meteor-hint,#course-stage,#boss-q,#report-modal,#save-modal,#import-modal,#settings-modal,.no-easy";
+    const isEasy = () => saveData.settings.easyText === "on" || (saveData.settings.easyText === "auto" && ["g1", "g2"].includes(saveData.settings.pool));
+    let easyObserver = null;
+
+    function easeNode(n) {
+      const v = n.nodeValue;
+      if (n.__easy === v || !/[一-龠]/.test(v) || !n.parentElement || n.parentElement.closest(EASY_SKIP)) return;
+      if (n.parentElement.id === "toast" && v.includes("（")) return;
+      const e = v.replace(EASY_RE, w => EASY_WORDS[w]);
+      if (e !== v) { n.__orig = v; n.__easy = e; n.nodeValue = e; }
+    }
+    function easeTree(root) {
+      if (root.nodeType === 3) { easeNode(root); return; }
+      if (root.nodeType !== 1 || root.closest(EASY_SKIP)) return;
+      const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+      while (w.nextNode()) easeNode(w.currentNode);
+    }
+    function applyEasyText() {
+      if (isEasy()) {
+        if (easyObserver) return;
+        easeTree(document.body);
+        easyObserver = new MutationObserver(list => list.forEach(m => {
+          if (m.type === "characterData") easeNode(m.target);
+          else m.addedNodes.forEach(easeTree);
+        }));
+        easyObserver.observe(document.body, { childList: true, subtree: true, characterData: true });
+      } else if (easyObserver) {
+        easyObserver.disconnect();
+        easyObserver = null;
+        const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+        while (w.nextNode()) { const n = w.currentNode; if (n.__easy && n.nodeValue === n.__easy) n.nodeValue = n.__orig; n.__easy = null; }
+      }
+    }
+
+    /* =====================================================================
+       v4-E. ボスの特殊能力
+       ===================================================================== */
+    const BOSS_SKILLS = {
+      smoke: { icon: "🌫️", name: "けむりまく", desc: "ときどき選択肢がけむりでかくれる" },
+      swap:  { icon: "🔀", name: "いれかえ", desc: "ときどき選択肢の場所が入れかわる" },
+      haste: { icon: "⏩", name: "せかせか", desc: "ときどき持ち時間が短くなる" },
+      heal:  { icon: "💚", name: "すいとり", desc: "まちがえるとボスのHPが回復する" },
+      guard: { icon: "🛡️", name: "かたいガード", desc: "連続正解するまでダメージが半分" }
+    };
+    // 小1の最初のボスだけは、練習として特殊能力なし
+    function bossSkillKey(key, areaIndex) {
+      const g = window.KANJI_DB.meta.findIndex(m => m.key === key);
+      return g + areaIndex === 0 ? null : Object.keys(BOSS_SKILLS)[(g + areaIndex - 1) % 5];
+    }
+
+    // 出題した直後に呼ぶ。3回に1回だけ発動
+    function castBossSkill(s) {
+      s.turnLimit = s.limitMs;
+      const key = s.boss.skill, line = document.getElementById("boss-line"), grid = document.querySelector("#boss-answers .options-grid");
+      if (!key || s.turn % 3 !== 0 || !grid) return;
+      const say = t => { line.textContent = `${BOSS_SKILLS[key].icon} ${t}`; };
+      if (key === "smoke") {
+        say("けむりまく！ 選択肢が見えない！");
+        grid.classList.add("smoke");
+        setTimeout(() => grid.classList.remove("smoke"), 1600);
+      } else if (key === "swap") {
+        say("いれかえ！ 場所がかわるぞ！");
+        setTimeout(() => {
+          if (!grid.isConnected || grid.querySelector(".correct, .wrong")) return;
+          grid.classList.add("moving"); // 入れかわる瞬間のおしまちがいを防ぐ
+          shuffle([...grid.children]).forEach(b => grid.appendChild(b));
+          setTimeout(() => grid.classList.remove("moving"), 350);
+        }, 1300);
+      } else if (key === "haste") {
+        say("せかせか！ 時間が短いぞ！");
+        s.turnLimit = s.limitMs * 0.65;
+      }
+    }
+
+    /* =====================================================================
+       v4-F. 図鑑のごほうび
+       ===================================================================== */
+    const REWARDS = [[25, 50], [50, 100], [75, 150], [100, 300]];
+    function discoverRate(key) {
+      const list = window.KANJI_DB.getByKey(key);
+      return list.length ? list.filter(k => (saveData.progress[k.id]?.correct || 0) > 0).length / list.length * 100 : 0;
+    }
+    const claimable = key => REWARDS.filter(([p]) => discoverRate(key) >= p && !saveData.rewards[`${key}_${p}`]);
+
+    function renderRewards() {
+      const box = document.getElementById("zukan-rewards"), key = zukanGradeFilter;
+      box.innerHTML = "";
+      if (key === "all") {
+        const wait = window.KANJI_DB.meta.filter(m => claimable(m.key).length).map(m => m.label);
+        box.textContent = wait.length ? `🎁 ${wait.join("・")}に、うけとれるごほうびがあるよ！` : "🎁 学年ごとに、あつめた割合でごほうびがもらえるよ";
+        return;
+      }
+      const rate = discoverRate(key);
+      REWARDS.forEach(([p, coin]) => {
+        const got = saveData.rewards[`${key}_${p}`], ready = rate >= p && !got;
+        addButton(box, got ? `✅ ${p}%` : `${ready ? "🎁" : "🔒"} ${p}%　🪙${coin}`, "reward" + (ready ? " ready" : got ? " got" : ""), () => {
+          if (!ready) { if (!got) showToast(`${p}%あつめると 🪙${coin}もらえるよ！`); return; }
+          saveData.rewards[`${key}_${p}`] = 1;
+          saveData.coins += coin;
+          playTone("gift");
+          spawnExplosion(window.innerWidth / 2, window.innerHeight / 3, "#ffd23f", 40);
+          showToast(p === 100 ? `🏆 ${getGradeLabel(key)}コンプリート！ 🪙 +${coin}` : `🎁 ごほうび 🪙 +${coin}`);
+          persistSave();
+          renderRewards();
+        });
+      });
+    }
+
+    /* =====================================================================
+       v4-G. 習得度・苦手特訓
+       ===================================================================== */
+    // 日をあけながら3回つづけて正解した字を「おぼえた」とする
+    const isMastered = k => (saveData.progress[k.id]?.box || 0) >= 3;
+    function gradeProgress(key) {
+      const list = window.KANJI_DB.getByKey(key), n = list.length || 1;
+      const found = list.filter(k => (saveData.progress[k.id]?.correct || 0) > 0).length, done = list.filter(isMastered).length;
+      return { total: list.length, found, done, foundPct: found / n * 100, donePct: done / n * 100 };
+    }
+
+    // 形式ごとの正誤（f=漢字えらび r=読みえらび t=書く）を残し、苦手な形式から出す
+    const SKILL_KEY = { fill: "f", read: "r", trace: "t" };
+    function recordSkill(k, type, ok) {
+      const st = getKanjiStat(k.id), key = SKILL_KEY[type];
+      if (!st.sk) st.sk = {};
+      const v = st.sk[key] || (st.sk[key] = [0, 0]);
+      v[ok ? 0 : 1]++;
+    }
+    function bestType(k, i) {
+      const sk = saveData.progress[k.id]?.sk || {}, usual = i % 3 === 2 && hasStrokes(k) ? "trace" : quizType(i);
+      const bad = t => { const v = sk[SKILL_KEY[t]]; return v ? v[1] / (v[0] + v[1]) : 0; };
+      const worst = ["fill", "read", "trace"].filter(t => canAsk(k, t)).sort((a, b) => bad(b) - bad(a))[0];
+      return bad(worst) >= 0.4 && bad(worst) > bad(usual) ? worst : usual;
+    }
+    const otherType = t => (t === "fill" ? "read" : "fill");
+
+    function startWeakTraining() {
+      const ks = getWeakKanjiList().slice(0, 10);
+      if (!ks.length) { showToast("にがてな漢字はありません！ すごい！"); return; }
+      lastStart = startWeakTraining;
+      closeReportModal();
+      const items = [...shuffle(ks).map(k => ({ type: "fill", k })), ...shuffle(ks).map(k => ({ type: "read", k }))];
+      startCourse({ mode: "weak", title: "にがて特訓", items, requeue: true });
+    }
+
+    /* =====================================================================
+       v4-H. 保護者レポート
+       ===================================================================== */
+    let reportWeek = 0; // 0＝今週、-1＝先週
+    function weekLog(offset = 0) {
+      const now = new Date(), start = -((now.getDay() + 6) % 7) + offset * 7;
+      const out = { a: 0, c: 0, f: 0, t: 0, days: 0, from: dayStr(start), to: dayStr(start + 6) };
+      for (let i = 0; i < 7; i++) {
+        const L = saveData.log[dayStr(start + i)];
+        if (L) { out.a += L.a; out.c += L.c; out.f += L.f; out.t += L.t || 0; if (L.a > 0) out.days += 1; }
+      }
+      return out;
+    }
+    const md = d => `${Number(d.slice(5, 7))}/${Number(d.slice(8))}`;
+    const pctOf = w => (w.a ? Math.round(w.c / w.a * 100) : 0);
+
+    function openReportModal(week = 0) {
+      reportWeek = Math.max(-7, Math.min(0, week));
+      const w = weekLog(reportWeek), prev = weekLog(reportWeek - 1), acc = pctOf(w);
+      const seen = window.KANJI_DB.getAll().filter(k => (saveData.progress[k.id]?.correct || 0) > 0).length;
+      const weak = getWeakKanjiList().slice(0, 10);
+      const weakText = weak.length ? weak.map(k => `${k.kanji}（${getPrimaryReading(k)}）`).join("、") : "なし（すごい！）";
+      const diff = (a, b, unit) => (prev.a ? `<small>前の週 ${b}${unit}</small>` : "");
+      const min = Math.round(w.t / 60000);
+      const weeks = Array.from({ length: 8 }, (_, i) => weekLog(i - 7)), top = Math.max(1, ...weeks.map(x => x.a));
+      const grades = window.KANJI_DB.meta.map(m => ({ m, p: gradeProgress(m.key) })).filter(x => x.p.found > 0);
+      const box = document.getElementById("report-content");
+      box.innerHTML = `
+        <div class="rep-nav"><button onclick="openReportModal(${reportWeek - 1})" ${reportWeek <= -7 ? "disabled" : ""} aria-label="前の週">◀</button>
+          <b>${reportWeek === 0 ? "今週" : reportWeek === -1 ? "先週" : `${-reportWeek}週前`}（${md(w.from)}〜${md(w.to)}）</b>
+          <button onclick="openReportModal(${reportWeek + 1})" ${reportWeek >= 0 ? "disabled" : ""} aria-label="次の週">▶</button></div>
+        <div class="rep-grid">
+          <div>回答<b>${w.a}問</b>${diff(w.a, prev.a, "問")}</div>
+          <div>正答率<b>${acc}%</b>${diff(acc, pctOf(prev), "%")}</div>
+          <div>学習時間<b>${min}分</b>${diff(min, Math.round(prev.t / 60000), "分")}</div>
+          <div>学習した日<b>${w.days}日</b>${diff(w.days, prev.days, "日")}</div>
+          <div>はじめて正解した漢字<b>${w.f}字</b>${diff(w.f, prev.f, "字")}</div>
+          <div>連続記録<b>${dailyStreak()}日</b><small>最高 ${saveData.daily.best || 0}日</small></div>
+        </div>
+        <h4>8週間の回答数</h4>
+        <div class="rep-bars">${weeks.map((x, i) => `<div class="${i - 7 === reportWeek ? "on" : ""}"><em>${x.a || ""}</em><i style="height:${Math.round(x.a / top * 88)}px"></i><span>${md(x.from)}</span></div>`).join("")}</div>
+        <h4>学年ごとの習得度</h4>
+        ${grades.length ? grades.map(({ m, p }) => `<div class="rep-grade"><span>${m.label}</span><div class="dual"><i style="width:${p.foundPct}%"></i><b style="width:${p.donePct}%"></b></div><small>おぼえた ${p.done}／正解した ${p.found}／全 ${p.total}字</small></div>`).join("") : "<p>まだ記録がありません。</p>"}
+        <p class="rep-note">「おぼえた」は、日をあけながら3回つづけて正解した字です。1回だけの正解とは分けて数えています。</p>
+        <h4>にがてな字（上位10字）</h4><p class="rep-weak">${weakText}</p>`;
+      if (weak.length) addButton(box, `🔥 この${weak.length}字を特訓する`, "main-btn", () => withHowto("weak", startWeakTraining));
+      drawReportCanvas({ w, acc, seen, weakText, min });
+      document.getElementById("report-modal").classList.add("open");
+    }
+
+    /* =====================================================================
+       v4-I. セーブ（自動保存・短いセーブコード・復元前の確認）
+       ===================================================================== */
+    let saveTimer = null, saveLocked = false;
+    function scheduleSave() {
+      if (!saveTimer) saveTimer = setTimeout(flushSave, 1500);
+    }
+    // 画面を閉じるときは、まだ保存していない変更があるときだけ書く（別のタブの新しい記録を消さない）
+    function flushPending() { if (saveTimer) flushSave(); }
+    function flushSave() {
+      clearTimeout(saveTimer);
+      saveTimer = null;
+      if (saveLocked) return; // 復元した直後に、古い記録で上書きしない
+      try { localStorage.setItem(SAVE_KEY, JSON.stringify(saveData)); } catch (e) {}
+    }
+
+    const b64 = bytes => { let s = ""; for (let i = 0; i < bytes.length; i += 8192) s += String.fromCharCode(...bytes.subarray(i, i + 8192)); return btoa(s); };
+    const pipeBytes = async (bytes, stream) => new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(stream)).arrayBuffer());
+
+    // KB2＝圧縮版。圧縮に対応しない古いブラウザでは、これまでのKB1を出す
+    async function makeSaveCode() {
+      const bytes = new TextEncoder().encode(JSON.stringify(saveData));
+      if (window.CompressionStream) {
+        try { return "KB2:" + b64(await pipeBytes(bytes, new CompressionStream("deflate-raw"))); } catch (e) {}
+      }
+      return "KB1:" + b64(bytes);
+    }
+    async function readSaveCode(text) {
+      const raw = text.replace(/\s+/g, "");
+      let bytes = Uint8Array.from(atob(raw.replace(/^KB[12]:/, "")), c => c.charCodeAt(0));
+      if (raw.startsWith("KB2:")) {
+        if (!window.DecompressionStream) throw new Error("old-browser");
+        bytes = await pipeBytes(bytes, new DecompressionStream("deflate-raw"));
+      }
+      const obj = JSON.parse(new TextDecoder("utf-8", { fatal: true }).decode(bytes));
+      const isObj = v => !!v && typeof v === "object" && !Array.isArray(v);
+      if (!isObj(obj) || !isObj(obj.settings) || !isObj(obj.progress)) throw new Error("bad");
+      if (!Number.isFinite(obj.coins)) obj.coins = 0;
+      return obj;
+    }
+
+    async function openSaveModal() {
+      const out = document.getElementById("save-code-out");
+      out.value = "コードを作っています…";
+      document.getElementById("save-code-in").value = "";
+      document.getElementById("save-status").textContent = "";
+      document.getElementById("save-confirm").innerHTML = "";
+      let hasBackup = false;
+      try { hasBackup = !!localStorage.getItem(SAVE_KEY + "_backup"); } catch (e) {}
+      document.getElementById("save-undo").style.display = hasBackup ? "" : "none";
+      document.getElementById("save-modal").classList.add("open");
+      out.value = await makeSaveCode();
+    }
+
+    const describeSave = o => `正解した漢字 ${Object.values(o.progress).filter(p => p && p.correct > 0).length}字・コイン ${Number(o.coins).toLocaleString()}枚・最後の学習 ${Object.keys(o.log || {}).sort().pop() || (o.daily && o.daily.last) || "不明"}`;
+
+    async function restoreSaveCode() {
+      const status = document.getElementById("save-status"), box = document.getElementById("save-confirm");
+      box.innerHTML = "";
+      let obj;
+      try { obj = await readSaveCode(document.getElementById("save-code-in").value); }
+      catch (e) {
+        status.textContent = e.message === "old-browser" ? "⚠️ このブラウザは新しい形式のコードに対応していません。ブラウザを新しくしてください。" : "⚠️ コードが読み取れませんでした。全文を貼れているか確認してください。";
+        return;
+      }
+      status.textContent = "";
+      const p = document.createElement("p");
+      p.textContent = `コードの記録：${describeSave(obj)}\nいまの記録：${describeSave(saveData)}`;
+      box.appendChild(p);
+      addButton(box, "この記録に入れかえる", "main-btn", () => replaceSave(JSON.stringify(obj)));
+      addButton(box, "やめる", "main-btn sub", () => { box.innerHTML = ""; });
+    }
+
+    function replaceSave(text) {
+      const status = document.getElementById("save-status");
+      try {
+        saveLocked = true;
+        localStorage.setItem(SAVE_KEY + "_backup", JSON.stringify(saveData));
+        localStorage.setItem(SAVE_KEY, text);
+        status.textContent = "✅ 入れかえました。画面を読み直します…";
+        setTimeout(() => location.reload(), 700);
+      } catch (e) {
+        saveLocked = false;
+        status.textContent = "⚠️ この端末に保存できませんでした。空き容量やブラウザの設定を確認してください。";
+      }
+    }
+    function undoRestore() {
+      let old = null;
+      try { old = localStorage.getItem(SAVE_KEY + "_backup"); } catch (e) {}
+      if (old) replaceSave(old);
+    }
+</script>
 </body>
 </html>
